@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>(function(){try{var t=localStorage.getItem('theme');if(!t){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<title>Logistics World — Roshan Jose</title>
+<meta name="description" content="Roshan Jose — Logistics Professional. Industries, ERP experience, achievements and resume." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-world="logistics">
+
+<!-- Preloader -->
+<div class="preloader" id="preloader">
+  <div class="preloader-mark">
+    <span class="rj-ring"></span>
+    <span class="rj-letters">RJ</span>
+  </div>
+  <div class="preloader-bar"><span></span></div>
+</div>
+
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- NAVBAR -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">RJ</span>
+      <span class="brand-name">Roshan Jose</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="developer.html" class="nav-link">Developer</a>
+      <a href="logistics.html" class="nav-link active">Logistics</a>
+      <a href="projects.html" class="nav-link">Projects</a>
+      <a href="startup.html" class="nav-link">Startup</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark / light mode">
+        <i class="fa-solid fa-sun icon-sun"></i>
+        <i class="fa-solid fa-moon icon-moon"></i>
+      </button>
+      <button class="btn btn-hire" id="hireBtn"><i class="fa-solid fa-bolt"></i> <span>Hire Me</span></button>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ LOGISTICS HERO / OPERATIONS DASHBOARD ============ -->
+<section class="dashboard dashboard-log" id="log-hero">
+  <div class="log-hero page-head">
+    <div class="log-hero-overlay"></div>
+    <div class="section-inner">
+      <p class="section-eyebrow orange">Logistics World</p>
+      <h2 class="section-title">Logistics Operations</h2>
+      <p class="section-lead">Efficient operations. Global reach. Delivering value across the world.</p>
+
+      <div class="kpi-row kpi-row-log">
+        <div class="kpi"><i class="fa-solid fa-box kpi-icon orange"></i><div><span class="kpi-num" data-count="120">0</span><small>+ Shipments</small></div></div>
+        <div class="kpi"><i class="fa-solid fa-earth-asia kpi-icon cyan"></i><div><span class="kpi-num" data-count="35">0</span><small>+ Countries</small></div></div>
+        <div class="kpi"><i class="fa-solid fa-truck kpi-icon orange"></i><div><span class="kpi-num" data-count="98">0</span><small>% On Time Delivery</small></div></div>
+        <div class="kpi"><i class="fa-solid fa-headset kpi-icon purple"></i><div><span class="kpi-num">24/7</span><small>Operations</small></div></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="section-inner">
+    <div class="dash-panels">
+      <div class="panel">
+        <div class="panel-head"><h3>Operations Overview</h3></div>
+        <div class="world-map">
+          <svg viewBox="0 0 600 260" class="route-svg" aria-hidden="true">
+            <path d="M60,200 Q200,60 300,120 T520,80" class="route-line"/>
+            <path d="M60,200 Q160,220 260,180 T480,200" class="route-line route-line-2"/>
+            <circle cx="60" cy="200" r="5" class="route-dot"/>
+            <circle cx="300" cy="120" r="5" class="route-dot"/>
+            <circle cx="520" cy="80" r="5" class="route-dot"/>
+            <circle cx="480" cy="200" r="5" class="route-dot"/>
+          </svg>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Shipment Status</h3></div>
+        <ul class="status-list">
+          <li><span class="dot dot-blue"></span>In Transit <b>42</b></li>
+          <li><span class="dot dot-purple"></span>In Warehouse <b>28</b></li>
+          <li><span class="dot dot-orange"></span>Out for Delivery <b>15</b></li>
+          <li><span class="dot dot-green"></span>Delivered <b>120</b></li>
+        </ul>
+        <div class="panel-head" style="margin-top:22px;"><h3>Top Goods</h3></div>
+        <div class="donut-legend">
+          <div class="donut" style="--p1:52; --p2:83; --c1:var(--cyan); --c2:var(--purple); --c3:var(--orange);"></div>
+          <ul>
+            <li><span class="dot dot-cyan"></span>Electronics <b>52%</b></li>
+            <li><span class="dot dot-purple"></span>Textiles <b>31%</b></li>
+            <li><span class="dot dot-orange"></span>Machinery <b>10%</b></li>
+            <li><span class="dot dot-blue"></span>Others <b>7%</b></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ INDUSTRIES WORKED ============ -->
+<section class="industries" id="industries">
+  <div class="section-inner">
+    <p class="section-eyebrow orange">Industries Worked</p>
+    <h2 class="section-title">Sectors I've moved goods for</h2>
+
+    <div class="industry-grid">
+      <div class="industry-tile"><i class="fa-solid fa-shirt"></i><span>Fashion &amp; Apparel</span></div>
+      <div class="industry-tile"><i class="fa-solid fa-microchip"></i><span>Electronics</span></div>
+      <div class="industry-tile"><i class="fa-solid fa-car"></i><span>Automotive Parts</span></div>
+      <div class="industry-tile"><i class="fa-solid fa-pump-soap"></i><span>FMCG</span></div>
+      <div class="industry-tile"><i class="fa-solid fa-pills"></i><span>Pharmaceuticals</span></div>
+      <div class="industry-tile"><i class="fa-solid fa-cart-shopping"></i><span>E-Commerce Retail</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MODULES WORKED ============ -->
+<section class="modules" id="modules">
+  <div class="section-inner">
+    <p class="section-eyebrow orange">Modules Worked</p>
+    <h2 class="section-title">Where I add value <span class="grad-text">day to day</span></h2>
+
+    <div class="module-grid">
+      <div class="module-card">
+        <i class="fa-solid fa-file-invoice"></i>
+        <h3>Procurement &amp; Sourcing</h3>
+        <p>Vendor coordination, purchase orders and cost negotiation for reliable, on-budget sourcing.</p>
+      </div>
+      <div class="module-card">
+        <i class="fa-solid fa-warehouse"></i>
+        <h3>Warehouse Management</h3>
+        <p>Space planning, stock placement and dispatch flows that keep a warehouse moving without bottlenecks.</p>
+      </div>
+      <div class="module-card">
+        <i class="fa-solid fa-boxes-stacked"></i>
+        <h3>Inventory Control</h3>
+        <p>Stock accuracy, cycle counts and reorder thresholds to avoid both stockouts and overstock.</p>
+      </div>
+      <div class="module-card">
+        <i class="fa-solid fa-plane-departure"></i>
+        <h3>Import &amp; Export</h3>
+        <p>Customs documentation, compliance and coordination with freight forwarders across borders.</p>
+      </div>
+      <div class="module-card">
+        <i class="fa-solid fa-route"></i>
+        <h3>Freight &amp; Distribution</h3>
+        <p>Route planning and carrier management to balance delivery speed against cost.</p>
+      </div>
+      <div class="module-card">
+        <i class="fa-solid fa-headset"></i>
+        <h3>Customer Service &amp; Support</h3>
+        <p>Shipment tracking, issue resolution and clear communication that keeps clients confident.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ERP EXPERIENCE ============ -->
+<section class="erp" id="erp">
+  <div class="section-inner">
+    <p class="section-eyebrow orange">ERP Experience</p>
+    <h2 class="section-title">Systems I run operations on</h2>
+
+    <div class="erp-grid">
+      <div class="erp-card">
+        <span class="erp-logo">O</span>
+        <h4>Odoo</h4>
+        <p>Inventory, purchase &amp; sales modules for day-to-day operations.</p>
+      </div>
+      <div class="erp-card">
+        <span class="erp-logo">SAP</span>
+        <h4>SAP Business One</h4>
+        <p>Order processing and warehouse tracking for mid-size shipments.</p>
+      </div>
+      <div class="erp-card">
+        <span class="erp-logo">Z</span>
+        <h4>Zoho Inventory</h4>
+        <p>Stock sync and multi-warehouse management for smaller accounts.</p>
+      </div>
+      <div class="erp-card">
+        <span class="erp-logo">T</span>
+        <h4>Tally ERP</h4>
+        <p>Invoicing and financial reconciliation tied to shipment records.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACHIEVEMENTS ============ -->
+<section class="achievements" id="achievements">
+  <div class="section-inner">
+    <p class="section-eyebrow orange">Achievements</p>
+    <h2 class="section-title">Impact on the ground</h2>
+
+    <div class="achieve-grid">
+      <div class="achieve-card">
+        <span class="achieve-icon"><i class="fa-solid fa-clock-rotate-left"></i></span>
+        <h4>Faster Customs Clearance</h4>
+        <p>Redesigned documentation checks that cut average clearance time significantly across key trade lanes.</p>
+      </div>
+      <div class="achieve-card">
+        <span class="achieve-icon"><i class="fa-solid fa-truck-fast"></i></span>
+        <h4>98% On-Time Delivery</h4>
+        <p>Maintained a consistent on-time delivery rate across 120+ shipments and 35+ countries.</p>
+      </div>
+      <div class="achieve-card">
+        <span class="achieve-icon"><i class="fa-solid fa-coins"></i></span>
+        <h4>Leaner Warehouse Costs</h4>
+        <p>Improved stock placement and cycle counting to reduce holding costs and manual stock errors.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="gallery" id="gallery">
+  <div class="section-inner">
+    <p class="section-eyebrow orange">Gallery</p>
+    <h2 class="section-title">On the operations floor</h2>
+
+    <div class="gallery-grid">
+      <div class="gallery-tile g1"><i class="fa-solid fa-warehouse"></i></div>
+      <div class="gallery-tile g2"><i class="fa-solid fa-ship"></i></div>
+      <div class="gallery-tile g3"><i class="fa-solid fa-boxes-packing"></i></div>
+      <div class="gallery-tile g4"><i class="fa-solid fa-truck-fast"></i></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LOGISTICS RESUME CTA ============ -->
+<section class="resume-band orange">
+  <div class="section-inner">
+    <div>
+      <h3>Looking for logistics support?</h3>
+      <p>Download my logistics resume — roles, industries and ERP experience in one PDF.</p>
+    </div>
+    <button class="btn btn-outline-orange" id="resumeBtn"><i class="fa-solid fa-download"></i> Download Resume</button>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="section-inner footer-inner">
+    <div class="brand"><span class="brand-mark">RJ</span><span class="brand-name">Roshan Jose</span></div>
+    <p>Developer · Logistics Professional</p>
+    <div class="contact-socials">
+      <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="mailto:roshan@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+    <p>&copy; <span id="year"></span> Roshan Jose. Built with HTML, CSS &amp; JavaScript.</p>
+    <button class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  </div>
+</footer>
+
+<!-- ============ AI ASSISTANT ============ -->
+<div class="ai-widget" id="aiWidget">
+  <button class="ai-fab" id="aiFab" aria-label="Open AI Assistant"><i class="fa-solid fa-robot"></i></button>
+
+  <div class="ai-panel" id="aiPanel">
+    <div class="ai-panel-head">
+      <div class="ai-avatar"><i class="fa-solid fa-robot"></i></div>
+      <div><strong>AI Assistant</strong><p>Ask me anything about my work, skills or experience.</p></div>
+      <button class="ai-close" id="aiClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <div class="ai-body" id="aiBody">
+      <div class="ai-msg ai-msg-bot">Hi! I'm your AI assistant. You can ask me about Roshan's projects, skills, experience and more.</div>
+    </div>
+
+    <div class="ai-suggestions" id="aiSuggestions">
+      <button data-q="Tell me about Roshan">Tell me about Roshan</button>
+      <button data-q="What projects has he built?">What projects has he built?</button>
+      <button data-q="What are his skills?">What are his skills?</button>
+      <button data-q="Download his resume">Download his resume</button>
+    </div>
+
+    <form class="ai-input" id="aiForm">
+      <input type="text" id="aiInput" placeholder="Ask a question..." autocomplete="off" />
+      <button type="submit" aria-label="Send"><i class="fa-solid fa-paper-plane"></i></button>
+    </form>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

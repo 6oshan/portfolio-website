@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>(function(){try{var t=localStorage.getItem('theme');if(!t){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<title>Developer World — Roshan Jose</title>
+<meta name="description" content="Roshan Jose — Full Stack Developer. Projects, tech stack, experience, certificates and resume." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-world="developer">
+
+<!-- Preloader -->
+<div class="preloader" id="preloader">
+  <div class="preloader-mark">
+    <span class="rj-ring"></span>
+    <span class="rj-letters">RJ</span>
+  </div>
+  <div class="preloader-bar"><span></span></div>
+</div>
+
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- NAVBAR -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">RJ</span>
+      <span class="brand-name">Roshan Jose</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="developer.html" class="nav-link active">Developer</a>
+      <a href="logistics.html" class="nav-link">Logistics</a>
+      <a href="projects.html" class="nav-link">Projects</a>
+      <a href="startup.html" class="nav-link">Startup</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark / light mode">
+        <i class="fa-solid fa-sun icon-sun"></i>
+        <i class="fa-solid fa-moon icon-moon"></i>
+      </button>
+      <button class="btn btn-hire" id="hireBtn"><i class="fa-solid fa-bolt"></i> <span>Hire Me</span></button>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ DEVELOPER HERO / DASHBOARD ============ -->
+<section class="dashboard dashboard-dev page-head" id="dev-hero">
+  <div class="section-inner">
+    <div class="dash-head">
+      <div>
+        <p class="section-eyebrow">Developer World</p>
+        <h2 class="section-title">Hello, I'm Roshan <span class="wave">👋</span></h2>
+        <p class="section-lead">Full Stack Developer &amp; Problem Solver — I love turning ideas into real world digital products.</p>
+      </div>
+      <div class="dash-head-cta">
+        <button class="btn btn-outline-blue btn-sm" id="resumeBtn"><i class="fa-solid fa-download"></i> Download Resume</button>
+        <a class="btn btn-primary btn-sm" href="contact.html"><i class="fa-solid fa-paper-plane"></i> Contact Me</a>
+      </div>
+    </div>
+
+    <div class="kpi-row">
+      <div class="kpi"><i class="fa-solid fa-code kpi-icon blue"></i><div><span class="kpi-num" data-count="15">0</span><small>+ Projects Completed</small></div></div>
+      <div class="kpi"><i class="fa-solid fa-clock kpi-icon cyan"></i><div><span class="kpi-num" data-count="3">0</span><small>+ Years Experience</small></div></div>
+      <div class="kpi"><i class="fa-solid fa-layer-group kpi-icon purple"></i><div><span class="kpi-num" data-count="10">0</span><small>+ Technologies</small></div></div>
+      <div class="kpi"><i class="fa-solid fa-heart kpi-icon orange"></i><div><span class="kpi-num" data-count="5">0</span><small>+ Happy Clients</small></div></div>
+    </div>
+
+    <div class="dash-panels">
+      <div class="panel">
+        <div class="panel-head"><h3>Recent Projects</h3><a href="projects.html" class="panel-link">View All <i class="fa-solid fa-arrow-right"></i></a></div>
+        <div class="mini-projects">
+          <div class="mini-project" data-project="auctionx">
+            <span class="mp-icon gold"><i class="fa-solid fa-gavel"></i></span>
+            <div><strong>Auction X</strong><p>Live auction platform for bat&#8203;/&#8203;ball sportsmen.</p><small>React · Node.js · MongoDB</small></div>
+            <span class="mp-cta">Live Demo</span>
+          </div>
+          <div class="mini-project" data-project="weather">
+            <span class="mp-icon blue"><i class="fa-solid fa-cloud-sun"></i></span>
+            <div><strong>Weather App</strong><p>Real-time forecast application.</p><small>API · JS · CSS</small></div>
+            <span class="mp-cta">Live Demo</span>
+          </div>
+          <div class="mini-project" data-project="taskmanager">
+            <span class="mp-icon purple"><i class="fa-solid fa-list-check"></i></span>
+            <div><strong>Task Manager</strong><p>Task management app.</p><small>React · Firebase</small></div>
+            <span class="mp-cta">Live Demo</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head"><h3>Skills Overview</h3><a href="#techstack" data-goto-el="#techstack" class="panel-link">Full Skills <i class="fa-solid fa-arrow-right"></i></a></div>
+        <div class="skill-bars">
+          <div class="skill-bar"><span>JavaScript</span><div class="bar"><i style="width:90%"></i></div><b>90%</b></div>
+          <div class="skill-bar"><span>React</span><div class="bar"><i style="width:85%"></i></div><b>85%</b></div>
+          <div class="skill-bar"><span>Node.js</span><div class="bar"><i style="width:80%"></i></div><b>80%</b></div>
+          <div class="skill-bar"><span>Python</span><div class="bar"><i style="width:75%"></i></div><b>75%</b></div>
+          <div class="skill-bar"><span>MongoDB</span><div class="bar"><i style="width:70%"></i></div><b>70%</b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="bio" id="about">
+  <div class="section-inner">
+    <div class="bio-grid">
+      <div class="bio-visual"><i class="fa-solid fa-laptop-code"></i></div>
+      <div class="bio-copy">
+        <p class="section-eyebrow">About Me</p>
+        <h2 class="section-title">Turning ideas into <span class="grad-text">real products</span></h2>
+        <p>I'm a self-taught full stack developer from Kerala, India. I started programming in 2020 with no formal IT background, and since then I've shipped 15+ projects spanning real-time apps, e-commerce and internal tools.</p>
+        <p>I care about clean architecture, fast interfaces and code that's easy for the next person to pick up. Outside of client work, I'm usually prototyping something new — right now that's an AI-powered logistics tool.</p>
+        <p>When I'm not writing code, I'm applying the same systems-thinking to real-world logistics operations — see the <a href="logistics.html" style="color:var(--blue); text-decoration:underline; text-underline-offset:3px;">Logistics World</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TECH STACK ============ -->
+<section class="techstack" id="techstack">
+  <div class="section-inner">
+    <p class="section-eyebrow">Tech Stack</p>
+    <h2 class="section-title">Tools I build with</h2>
+
+    <div class="stack-grid">
+      <div class="stack-tile"><i class="fa-brands fa-html5" style="color:#E44D26"></i><span>HTML5</span></div>
+      <div class="stack-tile"><i class="fa-brands fa-css3-alt" style="color:#264DE4"></i><span>CSS3</span></div>
+      <div class="stack-tile"><i class="fa-brands fa-js" style="color:#F0DB4F"></i><span>JavaScript</span></div>
+      <div class="stack-tile"><i class="fa-brands fa-react" style="color:#61DAFB"></i><span>React</span></div>
+      <div class="stack-tile"><i class="fa-solid fa-wind" style="color:#38BDF8"></i><span>Tailwind</span></div>
+      <div class="stack-tile"><i class="fa-brands fa-node-js" style="color:#3C873A"></i><span>Node.js</span></div>
+      <div class="stack-tile"><i class="fa-solid fa-server" style="color:var(--text-dim)"></i><span>Express.js</span></div>
+      <div class="stack-tile"><i class="fa-brands fa-python" style="color:#3776AB"></i><span>Python</span></div>
+      <div class="stack-tile"><i class="fa-solid fa-leaf" style="color:#47A248"></i><span>MongoDB</span></div>
+      <div class="stack-tile"><i class="fa-solid fa-fire" style="color:#FFCA28"></i><span>Firebase</span></div>
+      <div class="stack-tile"><i class="fa-brands fa-git-alt" style="color:#F05032"></i><span>Git</span></div>
+      <div class="stack-tile"><i class="fa-brands fa-figma" style="color:#F24E1E"></i><span>Figma</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE / JOURNEY ============ -->
+<section class="journey" id="experience">
+  <div class="section-inner">
+    <p class="section-eyebrow">Experience</p>
+    <h2 class="section-title">Every step has shaped <span class="grad-text">who I am today</span></h2>
+
+    <div class="timeline">
+      <div class="timeline-line"></div>
+
+      <div class="tl-item" data-side="left">
+        <div class="tl-dot"></div>
+        <div class="tl-card"><span class="tl-year">2024</span><h4>Software Developer</h4><p>Working on impactful projects and solving real world problems.</p></div>
+      </div>
+      <div class="tl-item" data-side="right">
+        <div class="tl-dot"></div>
+        <div class="tl-card"><span class="tl-year">2023</span><h4>Python Full Stack Internship</h4><p>Learned and built multiple full stack applications.</p></div>
+      </div>
+      <div class="tl-item" data-side="left">
+        <div class="tl-dot"></div>
+        <div class="tl-card"><span class="tl-year">2022</span><h4>Started Professional Journey</h4><p>Began my journey in the field of technology.</p></div>
+      </div>
+      <div class="tl-item" data-side="right">
+        <div class="tl-dot"></div>
+        <div class="tl-card"><span class="tl-year">2021</span><h4>Self Learning</h4><p>Started learning programming on my own.</p></div>
+      </div>
+      <div class="tl-item" data-side="left">
+        <div class="tl-dot"></div>
+        <div class="tl-card"><span class="tl-year">2020</span><h4>No IT Background</h4><p>From a non-tech background with big dreams.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="projects" id="projects">
+  <div class="section-inner">
+    <p class="section-eyebrow">Selected Work</p>
+    <h2 class="section-title">Projects</h2>
+
+    <div class="proj-filters">
+      <button class="filter-chip active" data-filter="all">All</button>
+      <button class="filter-chip" data-filter="web">Web Apps</button>
+      <button class="filter-chip" data-filter="mobile">Mobile Apps</button>
+      <button class="filter-chip" data-filter="full">Full Stack</button>
+      <button class="filter-chip" data-filter="ui">UI/UX</button>
+    </div>
+
+    <div class="proj-grid" id="projGrid">
+      <button class="proj-card" data-cat="full web" data-project="auctionx">
+        <span class="proj-thumb thumb-gold"><i class="fa-solid fa-gavel"></i></span>
+        <strong>Auction X</strong><p>Live auction platform</p><small>React, Node.js, Socket.IO</small>
+      </button>
+      <button class="proj-card" data-cat="web" data-project="weather">
+        <span class="proj-thumb thumb-blue"><i class="fa-solid fa-cloud-sun"></i></span>
+        <strong>Weather App</strong><p>Weather forecasting app</p><small>API, JavaScript, CSS</small>
+      </button>
+      <button class="proj-card" data-cat="web full" data-project="taskmanager">
+        <span class="proj-thumb thumb-purple"><i class="fa-solid fa-list-check"></i></span>
+        <strong>Task Manager</strong><p>Task management app</p><small>React, Firebase</small>
+      </button>
+      <button class="proj-card" data-cat="full web" data-project="ecommerce">
+        <span class="proj-thumb thumb-dark"><i class="fa-solid fa-store"></i></span>
+        <strong>E-Commerce</strong><p>Online store app</p><small>Next.js, Stripe, MongoDB</small>
+      </button>
+      <button class="proj-card" data-cat="mobile full" data-project="chatapp">
+        <span class="proj-thumb thumb-cyan"><i class="fa-solid fa-comments"></i></span>
+        <strong>Chat App</strong><p>Real-time chat app</p><small>Socket.IO, Express, JS</small>
+      </button>
+      <button class="proj-card" data-cat="ui" data-project="portfolio">
+        <span class="proj-thumb thumb-orange"><i class="fa-solid fa-id-card"></i></span>
+        <strong>Portfolio Website</strong><p>Personal portfolio</p><small>HTML, CSS, JS</small>
+      </button>
+    </div>
+
+    <div class="proj-loadmore"><a class="btn btn-primary btn-sm" href="projects.html">View All Projects</a></div>
+  </div>
+</section>
+
+<!-- ============ PROJECT DETAIL ============ -->
+<section class="proj-detail" id="projectDetail">
+  <div class="section-inner">
+    <button class="back-link" id="backToProjects"><i class="fa-solid fa-arrow-left"></i> Back to Projects</button>
+
+    <div class="detail-grid">
+      <div class="detail-main">
+        <div class="detail-head">
+          <div>
+            <span class="tag-featured">Featured Project</span>
+            <h2 id="detailTitle">Auction X</h2>
+            <p id="detailDesc">A real-time auction platform for cricket lovers. Players can be listed, bid live and teams can manage their squads.</p>
+          </div>
+          <div class="detail-stack" id="detailStack">
+            <span>React</span><span>Node.js</span><span>MongoDB</span><span>Socket.IO</span><span>Express</span>
+          </div>
+        </div>
+        <div class="detail-mocks">
+          <div class="mock-phone"><i class="fa-solid fa-mobile-screen"></i></div>
+          <div class="mock-phone mock-phone-mid"><i class="fa-solid fa-mobile-screen"></i></div>
+          <div class="mock-phone"><i class="fa-solid fa-mobile-screen"></i></div>
+        </div>
+        <div class="detail-cta">
+          <button class="btn btn-primary btn-sm"><i class="fa-solid fa-play"></i> Live Demo</button>
+          <button class="btn btn-outline-blue btn-sm"><i class="fa-brands fa-github"></i> View on GitHub</button>
+        </div>
+      </div>
+
+      <aside class="detail-side">
+        <div class="detail-info">
+          <h4>Project Details</h4>
+          <p><span>Category</span><b id="dCategory">Full Stack Web App</b></p>
+          <p><span>Duration</span><b id="dDuration">3 Months</b></p>
+          <p><span>Team Size</span><b id="dTeam">1</b></p>
+          <p><span>Role</span><b id="dRole">Full Stack Developer</b></p>
+        </div>
+        <div class="detail-info">
+          <h4>Key Features</h4>
+          <ul id="dFeatures">
+            <li>Real-time live auction</li>
+            <li>Player management</li>
+            <li>Budget management</li>
+            <li>Team management</li>
+            <li>Bid history &amp; analytics</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CERTIFICATES ============ -->
+<section class="certs" id="certificates">
+  <div class="section-inner">
+    <p class="section-eyebrow">Credentials</p>
+    <h2 class="section-title">Certificates</h2>
+
+    <div class="certs-grid">
+      <div class="cert-card">
+        <span class="cert-icon"><i class="fa-solid fa-certificate"></i></span>
+        <h4>Python Full Stack Development</h4>
+        <span>2023</span>
+        <p>Completed an intensive full stack internship covering Python, databases and REST APIs.</p>
+      </div>
+      <div class="cert-card">
+        <span class="cert-icon"><i class="fa-brands fa-react"></i></span>
+        <h4>Modern React Development</h4>
+        <span>2023</span>
+        <p>Hooks, state management and component architecture for production-grade apps.</p>
+      </div>
+      <div class="cert-card">
+        <span class="cert-icon"><i class="fa-solid fa-diagram-project"></i></span>
+        <h4>JavaScript Algorithms &amp; Data Structures</h4>
+        <span>2022</span>
+        <p>Core computer science fundamentals applied to real problem solving.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESUME CTA ============ -->
+<section class="resume-band">
+  <div class="section-inner">
+    <div>
+      <h3>Want the full picture?</h3>
+      <p>Download my developer resume — experience, projects and skills in one PDF.</p>
+    </div>
+    <button class="btn btn-primary" id="resumeBtn2"><i class="fa-solid fa-download"></i> Download Resume</button>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="section-inner footer-inner">
+    <div class="brand"><span class="brand-mark">RJ</span><span class="brand-name">Roshan Jose</span></div>
+    <p>Developer · Logistics Professional</p>
+    <div class="contact-socials">
+      <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="mailto:roshan@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+    <p>&copy; <span id="year"></span> Roshan Jose. Built with HTML, CSS &amp; JavaScript.</p>
+    <button class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  </div>
+</footer>
+
+<!-- ============ AI ASSISTANT ============ -->
+<div class="ai-widget" id="aiWidget">
+  <button class="ai-fab" id="aiFab" aria-label="Open AI Assistant"><i class="fa-solid fa-robot"></i></button>
+
+  <div class="ai-panel" id="aiPanel">
+    <div class="ai-panel-head">
+      <div class="ai-avatar"><i class="fa-solid fa-robot"></i></div>
+      <div><strong>AI Assistant</strong><p>Ask me anything about my work, skills or experience.</p></div>
+      <button class="ai-close" id="aiClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <div class="ai-body" id="aiBody">
+      <div class="ai-msg ai-msg-bot">Hi! I'm your AI assistant. You can ask me about Roshan's projects, skills, experience and more.</div>
+    </div>
+
+    <div class="ai-suggestions" id="aiSuggestions">
+      <button data-q="Tell me about Roshan">Tell me about Roshan</button>
+      <button data-q="What projects has he built?">What projects has he built?</button>
+      <button data-q="What are his skills?">What are his skills?</button>
+      <button data-q="Download his resume">Download his resume</button>
+    </div>
+
+    <form class="ai-input" id="aiForm">
+      <input type="text" id="aiInput" placeholder="Ask a question..." autocomplete="off" />
+      <button type="submit" aria-label="Send"><i class="fa-solid fa-paper-plane"></i></button>
+    </form>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
