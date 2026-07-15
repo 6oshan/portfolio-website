@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>(function(){try{var t=localStorage.getItem('theme');if(!t){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<title>Projects — Roshan Jose</title>
+<meta name="description" content="Roshan Jose — Projects across development, logistics, AI and Odoo." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-world="developer">
+
+<!-- Preloader -->
+<div class="preloader" id="preloader">
+  <div class="preloader-mark">
+    <span class="rj-ring"></span>
+    <span class="rj-letters">RJ</span>
+  </div>
+  <div class="preloader-bar"><span></span></div>
+</div>
+
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- NAVBAR -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">RJ</span>
+      <span class="brand-name">Roshan Jose</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="developer.html" class="nav-link">Developer</a>
+      <a href="logistics.html" class="nav-link">Logistics</a>
+      <a href="projects.html" class="nav-link active">Projects</a>
+      <a href="startup.html" class="nav-link">Startup</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark / light mode">
+        <i class="fa-solid fa-sun icon-sun"></i>
+        <i class="fa-solid fa-moon icon-moon"></i>
+      </button>
+      <button class="btn btn-hire" id="hireBtn"><i class="fa-solid fa-bolt"></i> <span>Hire Me</span></button>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ PROJECTS ============ -->
+<section class="projects page-head" id="projects">
+  <div class="section-inner">
+    <p class="section-eyebrow">Selected Work</p>
+    <h2 class="section-title">Projects</h2>
+    <p class="section-lead">Everything from live auction platforms to Odoo warehouse automation — search or filter to find what you're after.</p>
+
+    <div class="proj-toolbar">
+      <div class="proj-search">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="projSearch" placeholder="Search projects..." autocomplete="off" />
+      </div>
+      <div class="proj-filters" style="margin:0;">
+        <button class="filter-chip active" data-filter="all">All</button>
+        <button class="filter-chip" data-filter="developer">Developer</button>
+        <button class="filter-chip" data-filter="logistics">Logistics</button>
+        <button class="filter-chip" data-filter="ai">AI</button>
+        <button class="filter-chip" data-filter="odoo">Odoo</button>
+        <button class="filter-chip" data-filter="websites">Websites</button>
+        <button class="filter-chip" data-filter="apps">Apps</button>
+      </div>
+    </div>
+
+    <div class="proj-grid" id="projGrid">
+      <button class="proj-card" data-cat="developer websites apps" data-project="auctionx">
+        <span class="proj-thumb thumb-gold"><i class="fa-solid fa-gavel"></i></span>
+        <strong>Auction X</strong><p>Live auction platform</p><small>React, Node.js, Socket.IO</small>
+      </button>
+      <button class="proj-card" data-cat="developer websites" data-project="weather">
+        <span class="proj-thumb thumb-blue"><i class="fa-solid fa-cloud-sun"></i></span>
+        <strong>Weather App</strong><p>Weather forecasting app</p><small>API, JavaScript, CSS</small>
+      </button>
+      <button class="proj-card" data-cat="developer apps websites" data-project="taskmanager">
+        <span class="proj-thumb thumb-purple"><i class="fa-solid fa-list-check"></i></span>
+        <strong>Task Manager</strong><p>Task management app</p><small>React, Firebase</small>
+      </button>
+      <button class="proj-card" data-cat="developer websites apps" data-project="ecommerce">
+        <span class="proj-thumb thumb-dark"><i class="fa-solid fa-store"></i></span>
+        <strong>E-Commerce</strong><p>Online store app</p><small>Next.js, Stripe, MongoDB</small>
+      </button>
+      <button class="proj-card" data-cat="developer apps" data-project="chatapp">
+        <span class="proj-thumb thumb-cyan"><i class="fa-solid fa-comments"></i></span>
+        <strong>Chat App</strong><p>Real-time chat app</p><small>Socket.IO, Express, JS</small>
+      </button>
+      <button class="proj-card" data-cat="developer websites" data-project="portfolio">
+        <span class="proj-thumb thumb-orange"><i class="fa-solid fa-id-card"></i></span>
+        <strong>Portfolio Website</strong><p>Personal portfolio</p><small>HTML, CSS, JS</small>
+      </button>
+      <button class="proj-card" data-cat="developer ai apps" data-project="axiora">
+        <span class="proj-thumb thumb-purple"><i class="fa-solid fa-brain"></i></span>
+        <strong>Axiora AI</strong><p>AI-powered logistics prototype</p><small>React, Node.js, OpenAI API</small>
+      </button>
+      <button class="proj-card" data-cat="developer logistics odoo" data-project="odooinventory">
+        <span class="proj-thumb thumb-blue"><i class="fa-solid fa-boxes-stacked"></i></span>
+        <strong>Odoo Inventory Automation</strong><p>Custom Odoo warehouse module</p><small>Odoo, Python, PostgreSQL</small>
+      </button>
+    </div>
+
+    <div class="proj-empty" id="projEmpty">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <p>No projects match that search or filter.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECT DETAIL ============ -->
+<section class="proj-detail" id="projectDetail">
+  <div class="section-inner">
+    <button class="back-link" id="backToProjects"><i class="fa-solid fa-arrow-left"></i> Back to Projects</button>
+
+    <div class="detail-grid">
+      <div class="detail-main">
+        <div class="detail-head">
+          <div>
+            <span class="tag-featured">Featured Project</span>
+            <h2 id="detailTitle">Auction X</h2>
+            <p id="detailDesc">A real-time auction platform for cricket lovers. Players can be listed, bid live and teams can manage their squads.</p>
+          </div>
+          <div class="detail-stack" id="detailStack">
+            <span>React</span><span>Node.js</span><span>MongoDB</span><span>Socket.IO</span><span>Express</span>
+          </div>
+        </div>
+        <div class="detail-mocks">
+          <div class="mock-phone"><i class="fa-solid fa-mobile-screen"></i></div>
+          <div class="mock-phone mock-phone-mid"><i class="fa-solid fa-mobile-screen"></i></div>
+          <div class="mock-phone"><i class="fa-solid fa-mobile-screen"></i></div>
+        </div>
+        <div class="detail-cta">
+          <button class="btn btn-primary btn-sm"><i class="fa-solid fa-play"></i> Live Demo</button>
+          <button class="btn btn-outline-blue btn-sm"><i class="fa-brands fa-github"></i> View on GitHub</button>
+        </div>
+      </div>
+
+      <aside class="detail-side">
+        <div class="detail-info">
+          <h4>Project Details</h4>
+          <p><span>Category</span><b id="dCategory">Full Stack Web App</b></p>
+          <p><span>Duration</span><b id="dDuration">3 Months</b></p>
+          <p><span>Team Size</span><b id="dTeam">1</b></p>
+          <p><span>Role</span><b id="dRole">Full Stack Developer</b></p>
+        </div>
+        <div class="detail-info">
+          <h4>Key Features</h4>
+          <ul id="dFeatures">
+            <li>Real-time live auction</li>
+            <li>Player management</li>
+            <li>Budget management</li>
+            <li>Team management</li>
+            <li>Bid history &amp; analytics</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="section-inner footer-inner">
+    <div class="brand"><span class="brand-mark">RJ</span><span class="brand-name">Roshan Jose</span></div>
+    <p>Developer · Logistics Professional</p>
+    <div class="contact-socials">
+      <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="mailto:roshan@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+    <p>&copy; <span id="year"></span> Roshan Jose. Built with HTML, CSS &amp; JavaScript.</p>
+    <button class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="developer.html">Developer</a>
+      <a href="logistics.html">Logistics</a>
+      <a href="projects.html">Projects</a>
+      <a href="skills.html">Skills</a>
+      <a href="startup.html">Startup</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ AI ASSISTANT ============ -->
+<div class="ai-widget" id="aiWidget">
+  <button class="ai-fab" id="aiFab" aria-label="Open AI Assistant"><i class="fa-solid fa-robot"></i></button>
+
+  <div class="ai-panel" id="aiPanel">
+    <div class="ai-panel-head">
+      <div class="ai-avatar"><i class="fa-solid fa-robot"></i></div>
+      <div><strong>AI Assistant</strong><p>Ask me anything about my work, skills or experience.</p></div>
+      <button class="ai-close" id="aiClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <div class="ai-body" id="aiBody">
+      <div class="ai-msg ai-msg-bot">Hi! I'm your AI assistant. You can ask me about Roshan's projects, skills, experience and more.</div>
+    </div>
+
+    <div class="ai-suggestions" id="aiSuggestions">
+      <button data-q="Tell me about Roshan">Tell me about Roshan</button>
+      <button data-q="What projects has he built?">What projects has he built?</button>
+      <button data-q="What are his skills?">What are his skills?</button>
+      <button data-q="Download his resume">Download his resume</button>
+    </div>
+
+    <form class="ai-input" id="aiForm">
+      <input type="text" id="aiInput" placeholder="Ask a question..." autocomplete="off" />
+      <button type="submit" aria-label="Send"><i class="fa-solid fa-paper-plane"></i></button>
+    </form>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

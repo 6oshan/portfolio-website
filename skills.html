@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>(function(){try{var t=localStorage.getItem('theme');if(!t){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<title>Skills — Roshan Jose</title>
+<meta name="description" content="Roshan Jose — Frontend, backend, database, framework, cloud, tools and logistics skills." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-world="developer">
+
+<!-- Preloader -->
+<div class="preloader" id="preloader">
+  <div class="preloader-mark">
+    <span class="rj-ring"></span>
+    <span class="rj-letters">RJ</span>
+  </div>
+  <div class="preloader-bar"><span></span></div>
+</div>
+
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- NAVBAR -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">RJ</span>
+      <span class="brand-name">Roshan Jose</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="developer.html" class="nav-link">Developer</a>
+      <a href="logistics.html" class="nav-link">Logistics</a>
+      <a href="projects.html" class="nav-link">Projects</a>
+      <a href="startup.html" class="nav-link">Startup</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark / light mode">
+        <i class="fa-solid fa-sun icon-sun"></i>
+        <i class="fa-solid fa-moon icon-moon"></i>
+      </button>
+      <button class="btn btn-hire" id="hireBtn"><i class="fa-solid fa-bolt"></i> <span>Hire Me</span></button>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ SKILLS ============ -->
+<section class="skillset page-head" id="skills">
+  <div class="section-inner">
+    <p class="section-eyebrow">Skills</p>
+    <h2 class="section-title">What I actually work with</h2>
+    <p class="section-lead">No percentage bars — just the real tools, sorted by where they fit, across both sides of what I do.</p>
+
+    <!-- Frontend -->
+    <div class="skillset-group">
+      <div class="skillset-head"><h3>Frontend</h3><span>UI &amp; client-side</span></div>
+      <div class="stack-grid">
+        <div class="stack-tile"><i class="fa-brands fa-html5" style="color:#E44D26"></i><span>HTML5</span></div>
+        <div class="stack-tile"><i class="fa-brands fa-css3-alt" style="color:#264DE4"></i><span>CSS3</span></div>
+        <div class="stack-tile"><i class="fa-brands fa-js" style="color:#F0DB4F"></i><span>JavaScript</span></div>
+        <div class="stack-tile"><i class="fa-solid fa-wind" style="color:#38BDF8"></i><span>Tailwind CSS</span></div>
+        <div class="stack-tile"><i class="fa-brands fa-bootstrap" style="color:#7952B3"></i><span>Bootstrap</span></div>
+        <div class="stack-tile"><i class="fa-solid fa-fill-drip" style="color:#EC4899"></i><span>Sass</span></div>
+      </div>
+    </div>
+
+    <!-- Backend -->
+    <div class="skillset-group">
+      <div class="skillset-head"><h3>Backend</h3><span>Server &amp; APIs</span></div>
+      <div class="stack-grid">
+        <div class="stack-tile"><i class="fa-brands fa-node-js" style="color:#3C873A"></i><span>Node.js</span></div>
+        <div class="stack-tile"><i class="fa-solid fa-server" style="color:var(--text-dim)"></i><span>Express.js</span></div>
+        <div class="stack-tile"><i class="fa-brands fa-python" style="color:#3776AB"></i><span>Python</span></div>
+        <div class="stack-tile"><i class="fa-solid fa-plug" style="color:var(--cyan)"></i><span>REST APIs</span></div>
+      </div>
+    </div>
+
+    <!-- Database -->
+    <div class="skillset-group">
+      <div class="skillset-head"><h3>Database</h3><span>Storage &amp; data</span></div>
+      <div class="stack-grid">
+        <div class="stack-tile"><i class="fa-solid fa-leaf" style="color:#47A248"></i><span>MongoDB</span></div>
+        <div class="stack-tile"><i class="fa-solid fa-elephant" style="color:#336791"></i><span>PostgreSQL</span></div>
+        <div class="stack-tile"><i class="fa-solid fa-fire" style="color:#FFCA28"></i><span>Firebase</span></div>
+        <div class="stack-tile"><i class="fa-solid fa-database" style="color:var(--blue)"></i><span>MySQL</span></div>
+      </div>
+    </div>
+
+    <!-- Framework -->
+    <div class="skillset-group">
+      <div class="skillset-head"><h3>Framework</h3><span>Structure &amp; tooling</span></div>
+      <div class="stack-grid">
+        <div class="stack-tile"><i class="fa-brands fa-react" style="color:#61DAFB"></i><span>React</span></div>
+        <div class="stack-tile"><i class="fa-solid fa-n" style="color:var(--text)"></i><span>Next.js</span></div>
+        <div class="stack-tile"><i class="fa-solid fa-bolt" style="color:var(--orange)"></i><span>Socket.IO</span></div>
+        <div class="stack-tile"><i class="fa-brands fa-vuejs" style="color:#42B883"></i><span>Vue.js</span></div>
+      </div>
+    </div>
+
+    <!-- Cloud & Tools -->
+    <div class="skillset-group">
+      <div class="skillset-head"><h3>Cloud &amp; Tools</h3><span>Workflow</span></div>
+      <div class="stack-grid">
+        <div class="stack-tile"><i class="fa-brands fa-git-alt" style="color:#F05032"></i><span>Git</span></div>
+        <div class="stack-tile"><i class="fa-brands fa-github" style="color:var(--text)"></i><span>GitHub</span></div>
+        <div class="stack-tile"><i class="fa-solid fa-cloud-arrow-up" style="color:#000000"></i><span>Vercel</span></div>
+        <div class="stack-tile"><i class="fa-brands fa-figma" style="color:#F24E1E"></i><span>Figma</span></div>
+        <div class="stack-tile"><i class="fa-solid fa-code" style="color:var(--blue)"></i><span>VS Code</span></div>
+        <div class="stack-tile"><i class="fa-solid fa-paper-plane" style="color:#FF6C37"></i><span>Postman</span></div>
+      </div>
+    </div>
+
+    <!-- Logistics Skills -->
+    <div class="skillset-group">
+      <div class="skillset-head"><h3>Logistics Skills</h3><span>Operations side</span></div>
+      <div class="stack-grid">
+        <div class="stack-tile"><i class="fa-solid fa-cubes" style="color:var(--orange)"></i><span>Odoo</span></div>
+        <div class="stack-tile"><i class="fa-solid fa-building" style="color:#0FAAFF"></i><span>SAP Business One</span></div>
+        <div class="stack-tile"><i class="fa-solid fa-boxes-stacked" style="color:var(--cyan)"></i><span>Zoho Inventory</span></div>
+        <div class="stack-tile"><i class="fa-solid fa-file-invoice-dollar" style="color:var(--purple)"></i><span>Tally ERP</span></div>
+        <div class="stack-tile"><i class="fa-solid fa-route" style="color:var(--orange)"></i><span>Supply Chain Planning</span></div>
+        <div class="stack-tile"><i class="fa-solid fa-passport" style="color:var(--blue)"></i><span>Customs Documentation</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="section-inner footer-inner">
+    <div class="brand"><span class="brand-mark">RJ</span><span class="brand-name">Roshan Jose</span></div>
+    <p>Developer · Logistics Professional</p>
+    <div class="contact-socials">
+      <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="mailto:roshan@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+    <p>&copy; <span id="year"></span> Roshan Jose. Built with HTML, CSS &amp; JavaScript.</p>
+    <button class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="developer.html">Developer</a>
+      <a href="logistics.html">Logistics</a>
+      <a href="projects.html">Projects</a>
+      <a href="skills.html" class="active">Skills</a>
+      <a href="startup.html">Startup</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ AI ASSISTANT ============ -->
+<div class="ai-widget" id="aiWidget">
+  <button class="ai-fab" id="aiFab" aria-label="Open AI Assistant"><i class="fa-solid fa-robot"></i></button>
+
+  <div class="ai-panel" id="aiPanel">
+    <div class="ai-panel-head">
+      <div class="ai-avatar"><i class="fa-solid fa-robot"></i></div>
+      <div><strong>AI Assistant</strong><p>Ask me anything about my work, skills or experience.</p></div>
+      <button class="ai-close" id="aiClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <div class="ai-body" id="aiBody">
+      <div class="ai-msg ai-msg-bot">Hi! I'm your AI assistant. You can ask me about Roshan's projects, skills, experience and more.</div>
+    </div>
+
+    <div class="ai-suggestions" id="aiSuggestions">
+      <button data-q="Tell me about Roshan">Tell me about Roshan</button>
+      <button data-q="What projects has he built?">What projects has he built?</button>
+      <button data-q="What are his skills?">What are his skills?</button>
+      <button data-q="Download his resume">Download his resume</button>
+    </div>
+
+    <form class="ai-input" id="aiForm">
+      <input type="text" id="aiInput" placeholder="Ask a question..." autocomplete="off" />
+      <button type="submit" aria-label="Send"><i class="fa-solid fa-paper-plane"></i></button>
+    </form>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

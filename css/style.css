@@ -685,6 +685,10 @@ section{ padding:110px 0; position:relative; }
 .footer{ border-top:1px solid var(--border-soft); padding:34px 0; }
 .footer-inner{ display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap; }
 .footer-inner p{ color:var(--text-faint); font-size:13px; }
+.footer-links{ display:flex; flex-wrap:wrap; gap:4px 18px; order:10; width:100%; justify-content:center; padding-top:18px; margin-top:6px; border-top:1px solid var(--border-soft); }
+.footer-links a{ color:var(--text-dim); font-size:13px; transition:color .2s ease; }
+.footer-links a:hover{ color:var(--text); }
+.footer-links a.active{ color:var(--blue); }
 .to-top{ width:42px; height:42px; border-radius:50%; border:1px solid var(--border); display:flex; align-items:center; justify-content:center; transition:border-color .2s ease, transform .2s ease; }
 .to-top:hover{ border-color:var(--blue); transform:translateY(-3px); }
 
@@ -1031,3 +1035,31 @@ section{ padding:110px 0; position:relative; }
 .vision-card h3{ font-family:var(--font-display); font-size:24px; font-weight:700; margin-bottom:14px; max-width:640px; margin-left:auto; margin-right:auto; }
 .vision-card p{ color:var(--text-dim); font-size:15.5px; max-width:600px; margin:0 auto; }
 @media (max-width:640px){ .vision-card{ padding:36px 24px; } }
+
+/* =========================================================
+   PROJECTS PAGE ADDITIONS
+   ========================================================= */
+.projects.page-head{ padding-top:150px; }
+.proj-toolbar{ display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; margin:36px 0 8px; }
+.proj-search{
+  display:flex; align-items:center; gap:10px; flex:1; min-width:220px; max-width:340px;
+  background:var(--input-bg); border:1px solid var(--border); border-radius:100px; padding:11px 18px;
+}
+.proj-search i{ color:var(--text-faint); font-size:13px; }
+.proj-search input{ flex:1; background:none; border:none; color:var(--text); font-size:13.5px; }
+.proj-search input:focus{ outline:none; }
+.proj-search input::placeholder{ color:var(--text-faint); }
+.proj-empty{ display:none; text-align:center; padding:60px 0; color:var(--text-dim); }
+.proj-empty.show{ display:block; }
+.proj-empty i{ font-size:26px; color:var(--text-faint); margin-bottom:12px; display:block; }
+@media (max-width:700px){ .proj-toolbar{ flex-direction:column; align-items:stretch; } .proj-search{ max-width:none; } }
+
+/* =========================================================
+   SKILLS PAGE ADDITIONS
+   ========================================================= */
+.skillset{ padding:100px 0 20px; }
+.skillset-group{ margin-bottom:56px; }
+.skillset-group:last-child{ margin-bottom:0; }
+.skillset-head{ display:flex; align-items:baseline; gap:12px; margin-bottom:20px; }
+.skillset-head h3{ font-family:var(--font-display); font-size:19px; font-weight:600; }
+.skillset-head span{ color:var(--text-faint); font-size:12.5px; font-family:var(--font-mono); }

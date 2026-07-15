@@ -155,22 +155,44 @@ document.addEventListener('DOMContentLoaded', () => {
     revealTargets.forEach(el => revealObs.observe(el));
   }
 
-  /* ---------- Projects filter ---------- */
+  /* ---------- Projects filter + search ---------- */
   const filterChips = $$('.filter-chip');
   const projCards = $$('.proj-card');
-  if (filterChips.length) {
-    filterChips.forEach(chip => {
-      chip.addEventListener('click', () => {
-        filterChips.forEach(c => c.classList.remove('active'));
-        chip.classList.add('active');
-        const f = chip.dataset.filter;
-        projCards.forEach(card => {
-          const cats = card.dataset.cat.split(' ');
-          const show = f === 'all' || cats.includes(f);
-          card.classList.toggle('hide', !show);
+  const projSearch = document.getElementById('projSearch');
+  const projEmpty = document.getElementById('projEmpty');
+
+  if (projCards.length) {
+    let activeFilter = 'all';
+
+    const applyProjectFilters = () => {
+      const term = (projSearch && projSearch.value ? projSearch.value : '').trim().toLowerCase();
+      let visibleCount = 0;
+      projCards.forEach(card => {
+        const cats = (card.dataset.cat || '').split(' ');
+        const matchesFilter = activeFilter === 'all' || cats.includes(activeFilter);
+        const text = card.textContent.toLowerCase();
+        const matchesSearch = !term || text.includes(term);
+        const show = matchesFilter && matchesSearch;
+        card.classList.toggle('hide', !show);
+        if (show) visibleCount++;
+      });
+      if (projEmpty) projEmpty.classList.toggle('show', visibleCount === 0);
+    };
+
+    if (filterChips.length) {
+      filterChips.forEach(chip => {
+        chip.addEventListener('click', () => {
+          filterChips.forEach(c => c.classList.remove('active'));
+          chip.classList.add('active');
+          activeFilter = chip.dataset.filter;
+          applyProjectFilters();
         });
       });
-    });
+    }
+
+    if (projSearch) {
+      projSearch.addEventListener('input', applyProjectFilters);
+    }
   }
 
   /* ---------- Project detail data ---------- */
@@ -210,6 +232,18 @@ document.addEventListener('DOMContentLoaded', () => {
       desc: 'A personal portfolio designed to present dual career identity — developer and logistics professional — with a cinematic feel.',
       stack: ['HTML','CSS','JavaScript'],
       features: ['Dual-world navigation','Animated timeline','Responsive design','AI assistant widget']
+    },
+    axiora: {
+      title: 'Axiora AI', category: 'AI Prototype', duration: 'Ongoing', team: '1', role: 'Founder & Developer',
+      desc: 'An early-stage startup idea blending AI with real-world logistics operations — see the Startup page for the full vision.',
+      stack: ['React','Node.js','OpenAI API','MongoDB'],
+      features: ['AI-assisted shipment planning','Natural language operations queries','Prototype dashboard','Roadmap toward automation']
+    },
+    odooinventory: {
+      title: 'Odoo Inventory Automation', category: 'ERP Customization', duration: '1 Month', team: '1', role: 'Odoo Developer',
+      desc: 'Custom Odoo module that automated reorder alerts and synced warehouse stock across multiple locations.',
+      stack: ['Odoo', 'Python', 'PostgreSQL'],
+      features: ['Automated reorder alerts','Multi-warehouse stock sync','Custom reporting dashboard','Reduced manual stock errors']
     }
   };
 
