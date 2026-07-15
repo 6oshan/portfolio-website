@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>(function(){try{var t=localStorage.getItem('theme');if(!t){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<title>Startup — Axiora AI | Roshan Jose</title>
+<meta name="description" content="Axiora AI — Roshan Jose's startup idea blending AI with real-world logistics operations." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-world="developer">
+
+<!-- Preloader -->
+<div class="preloader" id="preloader">
+  <div class="preloader-mark">
+    <span class="rj-ring"></span>
+    <span class="rj-letters">RJ</span>
+  </div>
+  <div class="preloader-bar"><span></span></div>
+</div>
+
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- NAVBAR -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">RJ</span>
+      <span class="brand-name">Roshan Jose</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="developer.html" class="nav-link">Developer</a>
+      <a href="logistics.html" class="nav-link">Logistics</a>
+      <a href="projects.html" class="nav-link">Projects</a>
+      <a href="skills.html" class="nav-link">Skills</a>
+      <a href="startup.html" class="nav-link active">Startup</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark / light mode">
+        <i class="fa-solid fa-sun icon-sun"></i>
+        <i class="fa-solid fa-moon icon-moon"></i>
+      </button>
+      <button class="btn btn-hire" id="hireBtn"><i class="fa-solid fa-bolt"></i> <span>Hire Me</span></button>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ STARTUP HERO ============ -->
+<section class="startup-hero" id="startup">
+  <div class="section-inner">
+    <div class="logo-mark">Ax</div>
+    <p class="section-eyebrow" style="justify-content:center;">Startup Idea</p>
+    <h2 class="section-title">Axiora <span class="grad-text">AI</span></h2>
+    <p class="section-lead">An early-stage idea that blends artificial intelligence with real-world logistics operations — built from actually living in both worlds.</p>
+  </div>
+</section>
+
+<!-- ============ VISION ============ -->
+<section class="vision-2" id="vision">
+  <div class="section-inner">
+    <p class="section-eyebrow">Vision</p>
+    <h2 class="section-title">Why Axiora AI</h2>
+
+    <div class="vision-2-grid">
+      <div class="vision-2-card">
+        <i class="fa-solid fa-lightbulb"></i>
+        <h3>The Problem</h3>
+        <p>Most logistics software is built by people who've never run operations. It's powerful but disconnected from how shipments, warehouses and delays actually feel day to day.</p>
+      </div>
+      <div class="vision-2-card">
+        <i class="fa-solid fa-compass"></i>
+        <h3>The Idea</h3>
+        <p>Axiora AI is an assistant that sits on top of existing logistics systems, answers operational questions in plain language, and flags problems before they become delays.</p>
+      </div>
+      <div class="vision-2-card">
+        <i class="fa-solid fa-user-check"></i>
+        <h3>Why Me</h3>
+        <p>I've coordinated real shipments and written real software. Axiora AI is the product of noticing the same gaps from both sides of the table.</p>
+      </div>
+      <div class="vision-2-card">
+        <i class="fa-solid fa-seedling"></i>
+        <h3>Where It Is Now</h3>
+        <p>Early prototype stage — validating the core "ask your operations data a question" flow with a small working demo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ARCHITECTURE ============ -->
+<section class="architecture" id="architecture">
+  <div class="section-inner">
+    <p class="section-eyebrow">Architecture</p>
+    <h2 class="section-title">How it's put together</h2>
+
+    <div class="arch-flow">
+      <div class="arch-step">
+        <i class="fa-solid fa-database"></i>
+        <h4>Operations Data</h4>
+        <p>Shipments, inventory &amp; ERP records</p>
+      </div>
+      <div class="arch-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="arch-step">
+        <i class="fa-solid fa-network-wired"></i>
+        <h4>Sync Layer</h4>
+        <p>Pulls &amp; normalizes data from connected systems</p>
+      </div>
+      <div class="arch-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="arch-step">
+        <i class="fa-solid fa-brain"></i>
+        <h4>AI Reasoning</h4>
+        <p>Interprets questions &amp; surfaces insights</p>
+      </div>
+      <div class="arch-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+      <div class="arch-step">
+        <i class="fa-solid fa-comment-dots"></i>
+        <h4>Chat Interface</h4>
+        <p>Plain-language answers &amp; alerts</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ROADMAP ============ -->
+<section class="roadmap" id="roadmap">
+  <div class="section-inner">
+    <p class="section-eyebrow">Roadmap</p>
+    <h2 class="section-title">Where it's headed</h2>
+
+    <div class="roadmap-grid">
+      <div class="roadmap-card done">
+        <span class="rm-phase">Phase 1</span>
+        <h4>Prototype</h4>
+        <p>Core chat-based query flow against a sample logistics dataset.</p>
+      </div>
+      <div class="roadmap-card active">
+        <span class="rm-phase">Phase 2</span>
+        <h4>Odoo Integration</h4>
+        <p>Connect directly to Odoo inventory &amp; shipment records for live answers.</p>
+      </div>
+      <div class="roadmap-card">
+        <span class="rm-phase">Phase 3</span>
+        <h4>Proactive Alerts</h4>
+        <p>Flag delays and stock issues before they're asked about.</p>
+      </div>
+      <div class="roadmap-card">
+        <span class="rm-phase">Phase 4</span>
+        <h4>Multi-Client Beta</h4>
+        <p>Pilot with a small group of logistics teams for real feedback.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FUTURE PRODUCTS ============ -->
+<section class="future-products" id="future-products">
+  <div class="section-inner">
+    <p class="section-eyebrow">Future Products</p>
+    <h2 class="section-title">What comes after</h2>
+
+    <div class="about-grid">
+      <div class="about-card">
+        <i class="fa-solid fa-route"></i>
+        <h3>Axiora Route</h3>
+        <p>A route optimization layer that plans deliveries around real-time traffic and cost data.</p>
+      </div>
+      <div class="about-card">
+        <i class="fa-solid fa-warehouse"></i>
+        <h3>Axiora Warehouse</h3>
+        <p>Smart slotting suggestions that reduce pick time in physical warehouses.</p>
+      </div>
+      <div class="about-card">
+        <i class="fa-solid fa-chart-line"></i>
+        <h3>Axiora Insights</h3>
+        <p>Forecasting layer that predicts demand spikes before they hit the warehouse floor.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="resume-band">
+  <div class="section-inner">
+    <div>
+      <h3>Interested in Axiora AI?</h3>
+      <p>I'm open to early feedback, collaborators, or just talking through the idea.</p>
+    </div>
+    <a class="btn btn-primary" href="contact.html"><i class="fa-solid fa-paper-plane"></i> Get in Touch</a>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="section-inner footer-inner">
+    <div class="brand"><span class="brand-mark">RJ</span><span class="brand-name">Roshan Jose</span></div>
+    <p>Developer · Logistics Professional</p>
+    <div class="contact-socials">
+      <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="mailto:roshan@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+    <p>&copy; <span id="year"></span> Roshan Jose. Built with HTML, CSS &amp; JavaScript.</p>
+    <button class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="developer.html">Developer</a>
+      <a href="logistics.html">Logistics</a>
+      <a href="projects.html">Projects</a>
+      <a href="skills.html">Skills</a>
+      <a href="startup.html" class="active">Startup</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ AI ASSISTANT ============ -->
+<div class="ai-widget" id="aiWidget">
+  <button class="ai-fab" id="aiFab" aria-label="Open AI Assistant"><i class="fa-solid fa-robot"></i></button>
+
+  <div class="ai-panel" id="aiPanel">
+    <div class="ai-panel-head">
+      <div class="ai-avatar"><i class="fa-solid fa-robot"></i></div>
+      <div><strong>AI Assistant</strong><p>Ask me anything about my work, skills or experience.</p></div>
+      <button class="ai-close" id="aiClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+
+    <div class="ai-body" id="aiBody">
+      <div class="ai-msg ai-msg-bot">Hi! I'm your AI assistant. You can ask me about Roshan's projects, skills, experience and more.</div>
+    </div>
+
+    <div class="ai-suggestions" id="aiSuggestions">
+      <button data-q="Tell me about Roshan">Tell me about Roshan</button>
+      <button data-q="What projects has he built?">What projects has he built?</button>
+      <button data-q="What are his skills?">What are his skills?</button>
+      <button data-q="Download his resume">Download his resume</button>
+    </div>
+
+    <form class="ai-input" id="aiForm">
+      <input type="text" id="aiInput" placeholder="Ask a question..." autocomplete="off" />
+      <button type="submit" aria-label="Send"><i class="fa-solid fa-paper-plane"></i></button>
+    </form>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
