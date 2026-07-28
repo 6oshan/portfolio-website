@@ -4,8 +4,8 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <script>(function(){try{var t=localStorage.getItem('theme');if(!t){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
-<title>Projects — Roshan Jose</title>
-<meta name="description" content="Roshan Jose — Projects across development, logistics, AI and Odoo." />
+<title>Projects — Roshan Jose Kurian</title>
+<meta name="description" content="Roshan Jose Kurian — Frontend and Python/Django projects, from live auction platforms to personal web apps." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -64,7 +64,7 @@
   <div class="section-inner">
     <p class="section-eyebrow">Selected Work</p>
     <h2 class="section-title">Projects</h2>
-    <p class="section-lead">Everything from live auction platforms to Odoo warehouse automation — search or filter to find what you're after.</p>
+    <p class="section-lead">From a live cricket auction platform to Python/Django apps and frontend mini-projects — search or filter to find what you're after.</p>
 
     <div class="proj-toolbar">
       <div class="proj-search">
@@ -73,47 +73,44 @@
       </div>
       <div class="proj-filters" style="margin:0;">
         <button class="filter-chip active" data-filter="all">All</button>
-        <button class="filter-chip" data-filter="developer">Developer</button>
-        <button class="filter-chip" data-filter="logistics">Logistics</button>
-        <button class="filter-chip" data-filter="ai">AI</button>
-        <button class="filter-chip" data-filter="odoo">Odoo</button>
-        <button class="filter-chip" data-filter="websites">Websites</button>
-        <button class="filter-chip" data-filter="apps">Apps</button>
+        <button class="filter-chip" data-filter="frontend">Frontend</button>
+        <button class="filter-chip" data-filter="python">Python &amp; Django</button>
+        <button class="filter-chip" data-filter="mini">Mini Projects</button>
       </div>
     </div>
 
     <div class="proj-grid" id="projGrid">
-      <button class="proj-card" data-cat="developer websites apps" data-project="auctionx">
+      <button class="proj-card" data-cat="frontend" data-project="auctionx">
         <span class="proj-thumb thumb-gold"><i class="fa-solid fa-gavel"></i></span>
-        <strong>Auction X</strong><p>Live auction platform</p><small>React, Node.js, Socket.IO</small>
+        <strong>Auction X</strong><p>Cricket auction web app</p><small>HTML, CSS, JS, Bootstrap</small>
       </button>
-      <button class="proj-card" data-cat="developer websites" data-project="weather">
+      <button class="proj-card" data-cat="python" data-project="weather">
         <span class="proj-thumb thumb-blue"><i class="fa-solid fa-cloud-sun"></i></span>
-        <strong>Weather App</strong><p>Weather forecasting app</p><small>API, JavaScript, CSS</small>
+        <strong>Weather Comparison App</strong><p>Compares weather between locations</p><small>Python, Django, REST API</small>
       </button>
-      <button class="proj-card" data-cat="developer apps websites" data-project="taskmanager">
-        <span class="proj-thumb thumb-purple"><i class="fa-solid fa-list-check"></i></span>
-        <strong>Task Manager</strong><p>Task management app</p><small>React, Firebase</small>
-      </button>
-      <button class="proj-card" data-cat="developer websites apps" data-project="ecommerce">
+      <button class="proj-card" data-cat="python" data-project="ecommerce">
         <span class="proj-thumb thumb-dark"><i class="fa-solid fa-store"></i></span>
-        <strong>E-Commerce</strong><p>Online store app</p><small>Next.js, Stripe, MongoDB</small>
+        <strong>E-Commerce App</strong><p>Personal e-commerce project</p><small>Frontend, Python, Django</small>
       </button>
-      <button class="proj-card" data-cat="developer apps" data-project="chatapp">
-        <span class="proj-thumb thumb-cyan"><i class="fa-solid fa-comments"></i></span>
-        <strong>Chat App</strong><p>Real-time chat app</p><small>Socket.IO, Express, JS</small>
+      <button class="proj-card" data-cat="python mini" data-project="todoapp">
+        <span class="proj-thumb thumb-purple"><i class="fa-solid fa-list-check"></i></span>
+        <strong>Todo App</strong><p>Task tracking application</p><small>Python, Django</small>
       </button>
-      <button class="proj-card" data-cat="developer websites" data-project="portfolio">
-        <span class="proj-thumb thumb-orange"><i class="fa-solid fa-id-card"></i></span>
-        <strong>Portfolio Website</strong><p>Personal portfolio</p><small>HTML, CSS, JS</small>
+      <button class="proj-card" data-cat="python mini" data-project="crudapp">
+        <span class="proj-thumb thumb-cyan"><i class="fa-solid fa-database"></i></span>
+        <strong>CRUD App</strong><p>Create, read, update, delete demo</p><small>Python, Django</small>
       </button>
-      <button class="proj-card" data-cat="developer ai apps" data-project="axiora">
-        <span class="proj-thumb thumb-purple"><i class="fa-solid fa-brain"></i></span>
-        <strong>Axiora AI</strong><p>AI-powered logistics prototype</p><small>React, Node.js, OpenAI API</small>
+      <button class="proj-card" data-cat="frontend mini" data-project="tictactoe">
+        <span class="proj-thumb thumb-orange"><i class="fa-solid fa-xmark"></i></span>
+        <strong>Tic Tac Toe</strong><p>Frontend mini project</p><small>HTML, CSS, JavaScript</small>
       </button>
-      <button class="proj-card" data-cat="developer logistics odoo" data-project="odooinventory">
-        <span class="proj-thumb thumb-blue"><i class="fa-solid fa-boxes-stacked"></i></span>
-        <strong>Odoo Inventory Automation</strong><p>Custom Odoo warehouse module</p><small>Odoo, Python, PostgreSQL</small>
+      <button class="proj-card" data-cat="frontend mini" data-project="calculator">
+        <span class="proj-thumb thumb-purple"><i class="fa-solid fa-calculator"></i></span>
+        <strong>Calculator</strong><p>Frontend mini project</p><small>HTML, CSS, JavaScript</small>
+      </button>
+      <button class="proj-card" data-cat="frontend mini" data-project="bmicalculator">
+        <span class="proj-thumb thumb-blue"><i class="fa-solid fa-weight-scale"></i></span>
+        <strong>BMI Calculator</strong><p>Frontend mini project</p><small>HTML, CSS, JavaScript</small>
       </button>
     </div>
 
@@ -135,10 +132,10 @@
           <div>
             <span class="tag-featured">Featured Project</span>
             <h2 id="detailTitle">Auction X</h2>
-            <p id="detailDesc">A real-time auction platform for cricket lovers. Players can be listed, bid live and teams can manage their squads.</p>
+            <p id="detailDesc">A web application for conducting cricket player auctions, including auction management and player/team interactions.</p>
           </div>
           <div class="detail-stack" id="detailStack">
-            <span>React</span><span>Node.js</span><span>MongoDB</span><span>Socket.IO</span><span>Express</span>
+            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span>
           </div>
         </div>
         <div class="detail-mocks">
@@ -155,19 +152,17 @@
       <aside class="detail-side">
         <div class="detail-info">
           <h4>Project Details</h4>
-          <p><span>Category</span><b id="dCategory">Full Stack Web App</b></p>
-          <p><span>Duration</span><b id="dDuration">3 Months</b></p>
+          <p><span>Category</span><b id="dCategory">Frontend Web App</b></p>
+          <p><span>Live</span><b id="dDuration">auctionx-v4.netlify.app</b></p>
           <p><span>Team Size</span><b id="dTeam">1</b></p>
-          <p><span>Role</span><b id="dRole">Full Stack Developer</b></p>
+          <p><span>Role</span><b id="dRole">Developer</b></p>
         </div>
         <div class="detail-info">
           <h4>Key Features</h4>
           <ul id="dFeatures">
-            <li>Real-time live auction</li>
-            <li>Player management</li>
-            <li>Budget management</li>
-            <li>Team management</li>
-            <li>Bid history &amp; analytics</li>
+            <li>Cricket player auction management</li>
+            <li>Player and team interactions</li>
+            <li>Deployed and live on Netlify</li>
           </ul>
         </div>
       </aside>
@@ -181,12 +176,12 @@
 <footer class="footer">
   <div class="section-inner footer-inner">
     <div class="brand"><span class="brand-mark">RJ</span><span class="brand-name">Roshan Jose</span></div>
-    <p>Developer · Logistics Professional</p>
+    <p>Frontend Developer</p>
     <div class="contact-socials">
       <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
       <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
       <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-      <a href="mailto:roshan@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      <a href="mailto:roshanjosekurian@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
     </div>
     <p>&copy; <span id="year"></span> Roshan Jose. Built with HTML, CSS &amp; JavaScript.</p>
     <button class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>

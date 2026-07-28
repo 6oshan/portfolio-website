@@ -198,52 +198,52 @@ document.addEventListener('DOMContentLoaded', () => {
   /* ---------- Project detail data ---------- */
   const PROJECTS = {
     auctionx: {
-      title: 'Auction X', category: 'Full Stack Web App', duration: '3 Months', team: '1', role: 'Full Stack Developer',
-      desc: 'A real-time auction platform for cricket lovers. Players can be listed, bid live and teams can manage their squads.',
-      stack: ['React','Node.js','MongoDB','Socket.IO','Express'],
-      features: ['Real-time live auction','Player management','Budget management','Team management','Bid history & analytics']
+      title: 'Auction X', category: 'Frontend Web App', duration: 'Live: auctionx-v4.netlify.app', team: '1', role: 'Developer',
+      desc: 'A web application for conducting cricket player auctions, including auction management and player/team interactions.',
+      stack: ['HTML','CSS','JavaScript','Bootstrap'],
+      features: ['Cricket player auction management','Player and team interactions','Deployed and live on Netlify']
     },
     weather: {
-      title: 'Weather App', category: 'Web App', duration: '2 Weeks', team: '1', role: 'Frontend Developer',
-      desc: 'A clean, fast weather forecasting app with live conditions, hourly and 7-day outlooks for any city in the world.',
-      stack: ['JavaScript','OpenWeather API','CSS3'],
-      features: ['Live current conditions','7-day forecast','Geolocation search','Unit toggle (°C/°F)']
-    },
-    taskmanager: {
-      title: 'Task Manager', category: 'Full Stack Web App', duration: '1 Month', team: '1', role: 'Full Stack Developer',
-      desc: 'A task management app with boards, due dates and real-time sync so teams stay aligned on priorities.',
-      stack: ['React','Firebase','Tailwind CSS'],
-      features: ['Drag-and-drop boards','Real-time sync','Due date reminders','Team assignment']
+      title: 'Weather Comparison App', category: 'Python / Django App', duration: '—', team: '1', role: 'Developer',
+      desc: 'A Django application using the OpenWeather API to retrieve and compare weather information between locations.',
+      stack: ['Python','Django','REST API'],
+      features: ['OpenWeather API integration','Compare weather across locations','Django templates and views']
     },
     ecommerce: {
-      title: 'E-Commerce', category: 'Full Stack Web App', duration: '2 Months', team: '2', role: 'Full Stack Developer',
-      desc: 'An online store with product catalog, cart, and secure checkout built for small businesses to sell globally.',
-      stack: ['Next.js','Stripe','MongoDB'],
-      features: ['Secure checkout','Inventory sync','Order tracking','Admin dashboard']
+      title: 'E-Commerce App', category: 'Personal Web Project', duration: '—', team: '1', role: 'Developer',
+      desc: 'A personal e-commerce application built using frontend technologies, Python, and Django.',
+      stack: ['HTML','CSS','JavaScript','Python','Django'],
+      features: ['Product listing and cart flow','Django backend','Frontend built from scratch']
     },
-    chatapp: {
-      title: 'Chat App', category: 'Full Stack Web App', duration: '3 Weeks', team: '1', role: 'Full Stack Developer',
-      desc: 'A real-time chat application with rooms, typing indicators and message history.',
-      stack: ['Socket.IO','Express','JavaScript'],
-      features: ['Real-time messaging','Typing indicators','Chat rooms','Message history']
+    todoapp: {
+      title: 'Todo App', category: 'Personal Web Project', duration: '—', team: '1', role: 'Developer',
+      desc: 'A Todo application built as part of internship and personal project work, covering CRUD operations and Django forms.',
+      stack: ['Python','Django'],
+      features: ['Create, update, delete tasks','Django forms and templates']
     },
-    portfolio: {
-      title: 'Portfolio Website', category: 'UI / UX', duration: '2 Weeks', team: '1', role: 'Designer & Developer',
-      desc: 'A personal portfolio designed to present dual career identity — developer and logistics professional — with a cinematic feel.',
+    crudapp: {
+      title: 'CRUD App', category: 'Personal Web Project', duration: '—', team: '1', role: 'Developer',
+      desc: 'A CRUD application demonstrating database operations, forms, and Django templates.',
+      stack: ['Python','Django'],
+      features: ['Create, read, update, delete operations','Database-backed forms']
+    },
+    tictactoe: {
+      title: 'Tic Tac Toe', category: 'Frontend Mini Project', duration: '—', team: '1', role: 'Developer',
+      desc: 'An interactive Tic Tac Toe game built to practice UI implementation and web development fundamentals.',
       stack: ['HTML','CSS','JavaScript'],
-      features: ['Dual-world navigation','Animated timeline','Responsive design','AI assistant widget']
+      features: ['Two-player game logic','Win detection','Responsive UI']
     },
-    axiora: {
-      title: 'Axiora AI', category: 'AI Prototype', duration: 'Ongoing', team: '1', role: 'Founder & Developer',
-      desc: 'An early-stage startup idea blending AI with real-world logistics operations — see the Startup page for the full vision.',
-      stack: ['React','Node.js','OpenAI API','MongoDB'],
-      features: ['AI-assisted shipment planning','Natural language operations queries','Prototype dashboard','Roadmap toward automation']
+    calculator: {
+      title: 'Calculator', category: 'Frontend Mini Project', duration: '—', team: '1', role: 'Developer',
+      desc: 'A responsive calculator app built with HTML, CSS, and JavaScript.',
+      stack: ['HTML','CSS','JavaScript'],
+      features: ['Basic arithmetic operations','Responsive layout']
     },
-    odooinventory: {
-      title: 'Odoo Inventory Automation', category: 'ERP Customization', duration: '1 Month', team: '1', role: 'Odoo Developer',
-      desc: 'Custom Odoo module that automated reorder alerts and synced warehouse stock across multiple locations.',
-      stack: ['Odoo', 'Python', 'PostgreSQL'],
-      features: ['Automated reorder alerts','Multi-warehouse stock sync','Custom reporting dashboard','Reduced manual stock errors']
+    bmicalculator: {
+      title: 'BMI Calculator', category: 'Frontend Mini Project', duration: '—', team: '1', role: 'Developer',
+      desc: 'A BMI calculator app that computes body mass index from user input.',
+      stack: ['HTML','CSS','JavaScript'],
+      features: ['BMI calculation from height & weight','Responsive UI']
     }
   };
 
@@ -331,13 +331,14 @@ document.addEventListener('DOMContentLoaded', () => {
     if (aiClose) aiClose.addEventListener('click', () => aiPanel.classList.remove('open'));
 
     const AI_RESPONSES = [
-      { keys: ['about', 'who', 'roshan'], reply: "Roshan is a Full Stack Developer and Logistics Professional based in Kerala, India. He builds web apps and optimizes supply chain operations — a rare dual skill set." },
-      { keys: ['project', 'built', 'work'], reply: "He's built Auction X (a live auction platform), a Weather App, a Task Manager, an E-Commerce store, a Chat App and this Portfolio. Check the Projects page for details!" },
-      { keys: ['skill', 'tech', 'stack'], reply: "His core stack: JavaScript, React, Node.js, Python, MongoDB, plus supply chain & inventory management skills from the logistics side." },
+      { keys: ['about', 'who', 'roshan'], reply: "Roshan Jose Kurian is a Frontend Developer based in Kerala, India, with 2+ years of experience building responsive interfaces for ERP, healthcare, and enterprise web platforms." },
+      { keys: ['project', 'built', 'work'], reply: "He's built Auction X (a live cricket auction platform), a Weather Comparison App, an E-Commerce app, a Todo app, a CRUD app, Tic Tac Toe, a Calculator, and a BMI Calculator. Check the Projects page for details!" },
+      { keys: ['skill', 'tech', 'stack'], reply: "His core stack: HTML5, CSS3, Bootstrap, JavaScript, jQuery, and Razor Views, plus working knowledge of React.js, ASP.NET MVC, Python, and Django." },
       { keys: ['resume', 'cv'], reply: "You can download his resume from the Developer World page — look for the 'Download Resume' button." },
-      { keys: ['contact', 'email', 'reach', 'hire'], reply: "You can reach Roshan at roshan@example.com or through the Contact page. He's open to work worldwide." },
-      { keys: ['experience', 'year'], reply: "Roshan has 3+ years of experience across development and logistics roles, having started his tech journey in 2020 with no formal IT background." },
-      { keys: ['logistics', 'supply', 'warehouse'], reply: "On the logistics side, Roshan manages 120+ shipments across 35+ countries with a 98% on-time delivery rate. Check the Logistics World page!" },
+      { keys: ['contact', 'email', 'reach', 'hire'], reply: "You can reach Roshan at roshanjosekurian@gmail.com or through the Contact page. He's open to freelance and full-time frontend roles." },
+      { keys: ['experience', 'year'], reply: "Roshan has 2+ years of experience as a Frontend Developer, including roles at Amplitude Software Systems / Jupiter Business Systems, MashupTech, and an internship at Inmakes Infotech." },
+      { keys: ['logistics', 'supply', 'warehouse'], reply: "Roshan holds a Diploma in Logistics & Shipping from the Indian Institute of Logistics — check out the Logistics World page for more." },
+      { keys: ['education', 'degree', 'college', 'university'], reply: "Roshan is pursuing his BCA at Manipal University Jaipur, alongside a Diploma in Financial Accounting (G-TEC, 2022) and a Diploma in Logistics & Shipping (2020)." },
     ];
 
     function getAIReply(text) {
