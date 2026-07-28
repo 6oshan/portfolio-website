@@ -1,232 +1,253 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<script>(function(){try{var t=localStorage.getItem('theme');if(!t){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
-<title>Projects — Roshan Jose Kurian</title>
-<meta name="description" content="Roshan Jose Kurian — Frontend and Python/Django projects, from live auction platforms to personal web apps." />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-<link rel="stylesheet" href="css/style.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>(function () { try { var t = localStorage.getItem('theme'); if (!t) { t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } document.documentElement.setAttribute('data-theme', t); } catch (e) { } })();</script>
+  <title>Projects — Roshan Jose Kurian</title>
+  <meta name="description"
+    content="Roshan Jose Kurian — Frontend and Python/Django projects, from live auction platforms to personal web apps." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css" />
 </head>
+
 <body data-world="developer">
 
-<!-- Preloader -->
-<div class="preloader" id="preloader">
-  <div class="preloader-mark">
-    <span class="rj-ring"></span>
-    <span class="rj-letters">RJ</span>
-  </div>
-  <div class="preloader-bar"><span></span></div>
-</div>
-
-<div class="cursor-glow" id="cursorGlow"></div>
-
-<!-- NAVBAR -->
-<header class="navbar" id="navbar">
-  <div class="nav-inner">
-    <a href="index.html" class="brand">
-      <span class="brand-mark">RJ</span>
-      <span class="brand-name">Roshan Jose</span>
-    </a>
-
-    <nav class="nav-links" id="navLinks">
-      <a href="index.html" class="nav-link">Home</a>
-      <a href="about.html" class="nav-link">About</a>
-      <a href="developer.html" class="nav-link">Developer</a>
-      <a href="logistics.html" class="nav-link">Logistics</a>
-      <a href="projects.html" class="nav-link active">Projects</a>
-      <a href="skills.html" class="nav-link">Skills</a>
-      <a href="startup.html" class="nav-link">Startup</a>
-      <a href="contact.html" class="nav-link">Contact</a>
-    </nav>
-
-    <div class="nav-actions">
-      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark / light mode">
-        <i class="fa-solid fa-sun icon-sun"></i>
-        <i class="fa-solid fa-moon icon-moon"></i>
-      </button>
-      <button class="btn btn-hire" id="hireBtn"><i class="fa-solid fa-bolt"></i> <span>Hire Me</span></button>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-mark">
+      <span class="rj-ring"></span>
+      <span class="rj-letters">RJ</span>
     </div>
+    <div class="preloader-bar"><span></span></div>
   </div>
-</header>
 
-<main id="top">
+  <div class="cursor-glow" id="cursorGlow"></div>
 
-<!-- ============ PROJECTS ============ -->
-<section class="projects page-head" id="projects">
-  <div class="section-inner">
-    <p class="section-eyebrow">Selected Work</p>
-    <h2 class="section-title">Projects</h2>
-    <p class="section-lead">From a live cricket auction platform to Python/Django apps and frontend mini-projects — search or filter to find what you're after.</p>
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">RJ</span>
+        <span class="brand-name">Roshan Jose</span>
+      </a>
 
-    <div class="proj-toolbar">
-      <div class="proj-search">
-        <i class="fa-solid fa-magnifying-glass"></i>
-        <input type="text" id="projSearch" placeholder="Search projects..." autocomplete="off" />
-      </div>
-      <div class="proj-filters" style="margin:0;">
-        <button class="filter-chip active" data-filter="all">All</button>
-        <button class="filter-chip" data-filter="frontend">Frontend</button>
-        <button class="filter-chip" data-filter="python">Python &amp; Django</button>
-        <button class="filter-chip" data-filter="mini">Mini Projects</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="developer.html" class="nav-link">Developer</a>
+        <a href="logistics.html" class="nav-link">Logistics</a>
+        <a href="projects.html" class="nav-link active">Projects</a>
+        <a href="skills.html" class="nav-link">Skills</a>
+        <a href="startup.html" class="nav-link">Startup</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark / light mode">
+          <i class="fa-solid fa-sun icon-sun"></i>
+          <i class="fa-solid fa-moon icon-moon"></i>
+        </button>
+        <button class="btn btn-hire" id="hireBtn"><i class="fa-solid fa-bolt"></i> <span>Hire Me</span></button>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
       </div>
     </div>
+  </header>
 
-    <div class="proj-grid" id="projGrid">
-      <button class="proj-card" data-cat="frontend" data-project="auctionx">
-        <span class="proj-thumb thumb-gold"><i class="fa-solid fa-gavel"></i></span>
-        <strong>Auction X</strong><p>Cricket auction web app</p><small>HTML, CSS, JS, Bootstrap</small>
-      </button>
-      <button class="proj-card" data-cat="python" data-project="weather">
-        <span class="proj-thumb thumb-blue"><i class="fa-solid fa-cloud-sun"></i></span>
-        <strong>Weather Comparison App</strong><p>Compares weather between locations</p><small>Python, Django, REST API</small>
-      </button>
-      <button class="proj-card" data-cat="python" data-project="ecommerce">
-        <span class="proj-thumb thumb-dark"><i class="fa-solid fa-store"></i></span>
-        <strong>E-Commerce App</strong><p>Personal e-commerce project</p><small>Frontend, Python, Django</small>
-      </button>
-      <button class="proj-card" data-cat="python mini" data-project="todoapp">
-        <span class="proj-thumb thumb-purple"><i class="fa-solid fa-list-check"></i></span>
-        <strong>Todo App</strong><p>Task tracking application</p><small>Python, Django</small>
-      </button>
-      <button class="proj-card" data-cat="python mini" data-project="crudapp">
-        <span class="proj-thumb thumb-cyan"><i class="fa-solid fa-database"></i></span>
-        <strong>CRUD App</strong><p>Create, read, update, delete demo</p><small>Python, Django</small>
-      </button>
-      <button class="proj-card" data-cat="frontend mini" data-project="tictactoe">
-        <span class="proj-thumb thumb-orange"><i class="fa-solid fa-xmark"></i></span>
-        <strong>Tic Tac Toe</strong><p>Frontend mini project</p><small>HTML, CSS, JavaScript</small>
-      </button>
-      <button class="proj-card" data-cat="frontend mini" data-project="calculator">
-        <span class="proj-thumb thumb-purple"><i class="fa-solid fa-calculator"></i></span>
-        <strong>Calculator</strong><p>Frontend mini project</p><small>HTML, CSS, JavaScript</small>
-      </button>
-      <button class="proj-card" data-cat="frontend mini" data-project="bmicalculator">
-        <span class="proj-thumb thumb-blue"><i class="fa-solid fa-weight-scale"></i></span>
-        <strong>BMI Calculator</strong><p>Frontend mini project</p><small>HTML, CSS, JavaScript</small>
-      </button>
-    </div>
+  <main id="top">
 
-    <div class="proj-empty" id="projEmpty">
-      <i class="fa-solid fa-magnifying-glass"></i>
-      <p>No projects match that search or filter.</p>
-    </div>
-  </div>
-</section>
+    <!-- ============ PROJECTS ============ -->
+    <section class="projects page-head" id="projects">
+      <div class="section-inner">
+        <p class="section-eyebrow">Selected Work</p>
+        <h2 class="section-title">Projects</h2>
+        <p class="section-lead">From a live cricket auction platform to Python/Django apps and frontend mini-projects —
+          search or filter to find what you're after.</p>
 
-<!-- ============ PROJECT DETAIL ============ -->
-<section class="proj-detail" id="projectDetail">
-  <div class="section-inner">
-    <button class="back-link" id="backToProjects"><i class="fa-solid fa-arrow-left"></i> Back to Projects</button>
-
-    <div class="detail-grid">
-      <div class="detail-main">
-        <div class="detail-head">
-          <div>
-            <span class="tag-featured">Featured Project</span>
-            <h2 id="detailTitle">Auction X</h2>
-            <p id="detailDesc">A web application for conducting cricket player auctions, including auction management and player/team interactions.</p>
+        <div class="proj-toolbar">
+          <div class="proj-search">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="projSearch" placeholder="Search projects..." autocomplete="off" />
           </div>
-          <div class="detail-stack" id="detailStack">
-            <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span>
+          <div class="proj-filters" style="margin:0;">
+            <button class="filter-chip active" data-filter="all">All</button>
+            <button class="filter-chip" data-filter="frontend">Frontend</button>
+            <button class="filter-chip" data-filter="python">Python &amp; Django</button>
+            <button class="filter-chip" data-filter="mini">Mini Projects</button>
           </div>
         </div>
-        <div class="detail-mocks">
-          <div class="mock-phone"><i class="fa-solid fa-mobile-screen"></i></div>
-          <div class="mock-phone mock-phone-mid"><i class="fa-solid fa-mobile-screen"></i></div>
-          <div class="mock-phone"><i class="fa-solid fa-mobile-screen"></i></div>
+
+        <div class="proj-grid" id="projGrid">
+          <button class="proj-card" data-cat="frontend" data-project="auctionx">
+            <span class="proj-thumb thumb-gold"><i class="fa-solid fa-gavel"></i></span>
+            <strong>Auction X</strong>
+            <p>Cricket auction web app</p><small>HTML, CSS, JS, Bootstrap</small>
+          </button>
+          <button class="proj-card" data-cat="python" data-project="weather">
+            <span class="proj-thumb thumb-blue"><i class="fa-solid fa-cloud-sun"></i></span>
+            <strong>Weather Comparison App</strong>
+            <p>Compares weather between locations</p><small>Python, Django, REST API</small>
+          </button>
+          <button class="proj-card" data-cat="python" data-project="ecommerce">
+            <span class="proj-thumb thumb-dark"><i class="fa-solid fa-store"></i></span>
+            <strong>E-Commerce App</strong>
+            <p>Personal e-commerce project</p><small>Frontend, Python, Django</small>
+          </button>
+          <button class="proj-card" data-cat="python mini" data-project="todoapp">
+            <span class="proj-thumb thumb-purple"><i class="fa-solid fa-list-check"></i></span>
+            <strong>Todo App</strong>
+            <p>Task tracking application</p><small>Python, Django</small>
+          </button>
+          <button class="proj-card" data-cat="python mini" data-project="crudapp">
+            <span class="proj-thumb thumb-cyan"><i class="fa-solid fa-database"></i></span>
+            <strong>CRUD App</strong>
+            <p>Create, read, update, delete demo</p><small>Python, Django</small>
+          </button>
+          <button class="proj-card" data-cat="frontend mini" data-project="tictactoe">
+            <span class="proj-thumb thumb-orange"><i class="fa-solid fa-xmark"></i></span>
+            <strong>Tic Tac Toe</strong>
+            <p>Frontend mini project</p><small>HTML, CSS, JavaScript</small>
+          </button>
+          <button class="proj-card" data-cat="frontend mini" data-project="calculator">
+            <span class="proj-thumb thumb-purple"><i class="fa-solid fa-calculator"></i></span>
+            <strong>Calculator</strong>
+            <p>Frontend mini project</p><small>HTML, CSS, JavaScript</small>
+          </button>
+          <button class="proj-card" data-cat="frontend mini" data-project="bmicalculator">
+            <span class="proj-thumb thumb-blue"><i class="fa-solid fa-weight-scale"></i></span>
+            <strong>BMI Calculator</strong>
+            <p>Frontend mini project</p><small>HTML, CSS, JavaScript</small>
+          </button>
         </div>
-        <div class="detail-cta">
-          <button class="btn btn-primary btn-sm"><i class="fa-solid fa-play"></i> Live Demo</button>
-          <button class="btn btn-outline-blue btn-sm"><i class="fa-brands fa-github"></i> View on GitHub</button>
+
+        <div class="proj-empty" id="projEmpty">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <p>No projects match that search or filter.</p>
         </div>
       </div>
+    </section>
 
-      <aside class="detail-side">
-        <div class="detail-info">
-          <h4>Project Details</h4>
-          <p><span>Category</span><b id="dCategory">Frontend Web App</b></p>
-          <p><span>Live</span><b id="dDuration">auctionx-v4.netlify.app</b></p>
-          <p><span>Team Size</span><b id="dTeam">1</b></p>
-          <p><span>Role</span><b id="dRole">Developer</b></p>
+    <!-- ============ PROJECT DETAIL ============ -->
+    <section class="proj-detail" id="projectDetail">
+      <div class="section-inner">
+        <button class="back-link" id="backToProjects"><i class="fa-solid fa-arrow-left"></i> Back to Projects</button>
+
+        <div class="detail-grid">
+          <div class="detail-main">
+            <div class="detail-head">
+              <div>
+                <span class="tag-featured">Featured Project</span>
+                <h2 id="detailTitle">Auction X</h2>
+                <p id="detailDesc">A web application for conducting cricket player auctions, including auction
+                  management and player/team interactions.</p>
+              </div>
+              <div class="detail-stack" id="detailStack">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span>
+              </div>
+            </div>
+            <div class="detail-mocks">
+              <div class="mock-phone"><i class="fa-solid fa-mobile-screen"></i></div>
+              <div class="mock-phone mock-phone-mid"><i class="fa-solid fa-mobile-screen"></i></div>
+              <div class="mock-phone"><i class="fa-solid fa-mobile-screen"></i></div>
+            </div>
+            <div class="detail-cta">
+              <a href="https://auctionx-v4.netlify.app/" class="btn btn-primary btn-sm" target="_blank"><i
+                  class="fa-solid fa-play"></i>
+                Live Demo</a>
+              <button class="btn btn-outline-blue btn-sm"><i class="fa-brands fa-github"></i> View on GitHub</button>
+            </div>
+          </div>
+
+          <aside class="detail-side">
+            <div class="detail-info">
+              <h4>Project Details</h4>
+              <p><span>Category</span><b id="dCategory">Frontend Web App</b></p>
+              <p><span>Live</span><b id="dDuration">auctionx-v4.netlify.app</b></p>
+              <p><span>Team Size</span><b id="dTeam">1</b></p>
+              <p><span>Role</span><b id="dRole">Developer</b></p>
+            </div>
+            <div class="detail-info">
+              <h4>Key Features</h4>
+              <ul id="dFeatures">
+                <li>Cricket player auction management</li>
+                <li>Player and team interactions</li>
+                <li>Deployed and live on Netlify</li>
+              </ul>
+            </div>
+          </aside>
         </div>
-        <div class="detail-info">
-          <h4>Key Features</h4>
-          <ul id="dFeatures">
-            <li>Cricket player auction management</li>
-            <li>Player and team interactions</li>
-            <li>Deployed and live on Netlify</li>
-          </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="section-inner footer-inner">
+      <div class="brand"><span class="brand-mark">RJ</span><span class="brand-name">Roshan Jose</span></div>
+      <p>Frontend Developer</p>
+      <div class="contact-socials">
+        <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="mailto:roshanjosekurian@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+      <p>&copy; <span id="year"></span> Roshan Jose. Built with HTML, CSS &amp; JavaScript.</p>
+      <button class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="developer.html">Developer</a>
+        <a href="logistics.html">Logistics</a>
+        <a href="projects.html">Projects</a>
+        <a href="skills.html">Skills</a>
+        <a href="startup.html">Startup</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ AI ASSISTANT ============ -->
+  <div class="ai-widget" id="aiWidget">
+    <button class="ai-fab" id="aiFab" aria-label="Open AI Assistant"><i class="fa-solid fa-robot"></i></button>
+
+    <div class="ai-panel" id="aiPanel">
+      <div class="ai-panel-head">
+        <div class="ai-avatar"><i class="fa-solid fa-robot"></i></div>
+        <div><strong>AI Assistant</strong>
+          <p>Ask me anything about my work, skills or experience.</p>
         </div>
-      </aside>
+        <button class="ai-close" id="aiClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <div class="ai-body" id="aiBody">
+        <div class="ai-msg ai-msg-bot">Hi! I'm your AI assistant. You can ask me about Roshan's projects, skills,
+          experience and more.</div>
+      </div>
+
+      <div class="ai-suggestions" id="aiSuggestions">
+        <button data-q="Tell me about Roshan">Tell me about Roshan</button>
+        <button data-q="What projects has he built?">What projects has he built?</button>
+        <button data-q="What are his skills?">What are his skills?</button>
+        <button data-q="Download his resume">Download his resume</button>
+      </div>
+
+      <form class="ai-input" id="aiForm">
+        <input type="text" id="aiInput" placeholder="Ask a question..." autocomplete="off" />
+        <button type="submit" aria-label="Send"><i class="fa-solid fa-paper-plane"></i></button>
+      </form>
     </div>
   </div>
-</section>
 
-</main>
-
-<!-- FOOTER -->
-<footer class="footer">
-  <div class="section-inner footer-inner">
-    <div class="brand"><span class="brand-mark">RJ</span><span class="brand-name">Roshan Jose</span></div>
-    <p>Frontend Developer</p>
-    <div class="contact-socials">
-      <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-      <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-      <a href="mailto:roshanjosekurian@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
-    </div>
-    <p>&copy; <span id="year"></span> Roshan Jose. Built with HTML, CSS &amp; JavaScript.</p>
-    <button class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
-    <div class="footer-links">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="developer.html">Developer</a>
-      <a href="logistics.html">Logistics</a>
-      <a href="projects.html">Projects</a>
-      <a href="skills.html">Skills</a>
-      <a href="startup.html">Startup</a>
-      <a href="contact.html">Contact</a>
-    </div>
-  </div>
-</footer>
-
-<!-- ============ AI ASSISTANT ============ -->
-<div class="ai-widget" id="aiWidget">
-  <button class="ai-fab" id="aiFab" aria-label="Open AI Assistant"><i class="fa-solid fa-robot"></i></button>
-
-  <div class="ai-panel" id="aiPanel">
-    <div class="ai-panel-head">
-      <div class="ai-avatar"><i class="fa-solid fa-robot"></i></div>
-      <div><strong>AI Assistant</strong><p>Ask me anything about my work, skills or experience.</p></div>
-      <button class="ai-close" id="aiClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
-    </div>
-
-    <div class="ai-body" id="aiBody">
-      <div class="ai-msg ai-msg-bot">Hi! I'm your AI assistant. You can ask me about Roshan's projects, skills, experience and more.</div>
-    </div>
-
-    <div class="ai-suggestions" id="aiSuggestions">
-      <button data-q="Tell me about Roshan">Tell me about Roshan</button>
-      <button data-q="What projects has he built?">What projects has he built?</button>
-      <button data-q="What are his skills?">What are his skills?</button>
-      <button data-q="Download his resume">Download his resume</button>
-    </div>
-
-    <form class="ai-input" id="aiForm">
-      <input type="text" id="aiInput" placeholder="Ask a question..." autocomplete="off" />
-      <button type="submit" aria-label="Send"><i class="fa-solid fa-paper-plane"></i></button>
-    </form>
-  </div>
-</div>
-
-<script src="js/script.js"></script>
+  <script src="js/script.js"></script>
 </body>
+
 </html>

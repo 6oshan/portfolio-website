@@ -1,269 +1,305 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<script>(function(){try{var t=localStorage.getItem('theme');if(!t){t=window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
-<title>About — Roshan Jose Kurian</title>
-<meta name="description" content="Roshan Jose Kurian — Full story. Who I am, career journey, education, experience, goals and future vision." />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-<link rel="stylesheet" href="css/style.css" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>(function () { try { var t = localStorage.getItem('theme'); if (!t) { t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } document.documentElement.setAttribute('data-theme', t); } catch (e) { } })();</script>
+  <title>About — Roshan Jose Kurian</title>
+  <meta name="description"
+    content="Roshan Jose Kurian — Full story. Who I am, career journey, education, experience, goals and future vision." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css" />
 </head>
+
 <body data-world="developer">
 
-<!-- Preloader -->
-<div class="preloader" id="preloader">
-  <div class="preloader-mark">
-    <span class="rj-ring"></span>
-    <span class="rj-letters">RJ</span>
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-mark">
+      <span class="rj-ring"></span>
+      <span class="rj-letters">RJ</span>
+    </div>
+    <div class="preloader-bar"><span></span></div>
   </div>
-  <div class="preloader-bar"><span></span></div>
-</div>
 
-<div class="cursor-glow" id="cursorGlow"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
 
-<!-- NAVBAR -->
-<header class="navbar" id="navbar">
-  <div class="nav-inner">
-    <a href="index.html" class="brand">
-      <span class="brand-mark">RJ</span>
-      <span class="brand-name">Roshan Jose</span>
-    </a>
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">RJ</span>
+        <span class="brand-name">Roshan Jose</span>
+      </a>
 
-    <nav class="nav-links" id="navLinks">
-      <a href="index.html" class="nav-link">Home</a>
-      <a href="about.html" class="nav-link active">About</a>
-      <a href="developer.html" class="nav-link">Developer</a>
-      <a href="logistics.html" class="nav-link">Logistics</a>
-      <a href="projects.html" class="nav-link">Projects</a>
-      <a href="skills.html" class="nav-link">Skills</a>
-      <a href="startup.html" class="nav-link">Startup</a>
-      <a href="contact.html" class="nav-link">Contact</a>
-    </nav>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link active">About</a>
+        <a href="developer.html" class="nav-link">Developer</a>
+        <a href="logistics.html" class="nav-link">Logistics</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="skills.html" class="nav-link">Skills</a>
+        <a href="startup.html" class="nav-link">Startup</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
 
-    <div class="nav-actions">
-      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark / light mode">
-        <i class="fa-solid fa-sun icon-sun"></i>
-        <i class="fa-solid fa-moon icon-moon"></i>
-      </button>
-      <button class="btn btn-hire" id="hireBtn"><i class="fa-solid fa-bolt"></i> <span>Hire Me</span></button>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
-        <span></span><span></span><span></span>
-      </button>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark / light mode">
+          <i class="fa-solid fa-sun icon-sun"></i>
+          <i class="fa-solid fa-moon icon-moon"></i>
+        </button>
+        <button class="btn btn-hire" id="hireBtn"><i class="fa-solid fa-bolt"></i> <span>Hire Me</span></button>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ WHO AM I ============ -->
+    <section class="bio about-hero" id="who">
+      <div class="section-inner">
+        <div class="bio-grid">
+          <div class="bio-visual"><img src="./images/profileimg.png" alt=""></div>
+          <div class="bio-copy">
+            <p class="section-eyebrow">Who Am I</p>
+            <h2 class="section-title">The <span class="grad-text">full story</span></h2>
+            <p>I'm Roshan Jose Kurian, a Frontend Developer based in Kerala, India, with 2+ years of experience building
+              and maintaining responsive web interfaces for ERP systems, logistics platforms, healthcare applications,
+              corporate websites, and customer/partner portals.</p>
+            <p>I started with zero IT background. What began as self-learning HTML, CSS and JavaScript turned into a
+              Python Full Stack internship, then a role building frontend components for enterprise business systems.
+            </p>
+            <p>I'm skilled in HTML5, CSS3, Bootstrap, JavaScript, jQuery and Razor Views, with working knowledge of
+              React.js, ASP.NET MVC, Python and Django — and I care about clean, responsive interfaces that hold up
+              across browsers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CAREER JOURNEY ============ -->
+    <section class="journey" id="journey">
+      <div class="section-inner">
+        <p class="section-eyebrow">Career Journey</p>
+        <h2 class="section-title">Every step has shaped <span class="grad-text">who I am today</span></h2>
+
+        <div class="timeline">
+          <div class="timeline-line"></div>
+
+          <div class="tl-item" data-side="left">
+            <div class="tl-dot"></div>
+            <div class="tl-card"><span class="tl-year">2024 — Present</span>
+              <h4>Frontend Developer</h4>
+              <p>Amplitude Software Systems Pvt. Ltd. / Jupiter Business Systems — building enterprise ERP, JBM and
+                Net4Log interfaces.</p>
+            </div>
+          </div>
+          <div class="tl-item" data-side="right">
+            <div class="tl-dot"></div>
+            <div class="tl-card"><span class="tl-year">Jan 2024</span>
+              <h4>Software Developer</h4>
+              <p>MashupTech, Infopark Technology Business Center, Kochi — responsive pages and frontend projects.</p>
+            </div>
+          </div>
+          <div class="tl-item" data-side="left">
+            <div class="tl-dot"></div>
+            <div class="tl-card"><span class="tl-year">Jan – Jun 2023</span>
+              <h4>Python Developer Intern</h4>
+              <p>Inmakes Infotech Pvt. Ltd., Kochi — Django apps, CRUD operations and templates.</p>
+            </div>
+          </div>
+          <div class="tl-item" data-side="right">
+            <div class="tl-dot"></div>
+            <div class="tl-card"><span class="tl-year">2022</span>
+              <h4>Diploma in Financial Accounting</h4>
+              <p>G-TEC Computer Education, Punalur, Kerala.</p>
+            </div>
+          </div>
+          <div class="tl-item" data-side="left">
+            <div class="tl-dot"></div>
+            <div class="tl-card"><span class="tl-year">2020</span>
+              <h4>Diploma in Logistics &amp; Shipping</h4>
+              <p>Indian Institute of Logistics.</p>
+            </div>
+          </div>
+          <div class="tl-item" data-side="right">
+            <div class="tl-dot"></div>
+            <div class="tl-card"><span class="tl-year">Ongoing</span>
+              <h4>BCA — Pursuing</h4>
+              <p>Manipal University Jaipur.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="education" id="education">
+      <div class="section-inner">
+        <p class="section-eyebrow">Education</p>
+        <h2 class="section-title">How I actually learned this</h2>
+
+        <div class="certs-grid">
+          <div class="cert-card">
+            <span class="cert-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+            <h4>Bachelor of Computer Applications (BCA)</h4>
+            <span>Pursuing — Manipal University Jaipur</span>
+            <p>Currently completing my BCA while working as a Frontend Developer.</p>
+          </div>
+          <div class="cert-card">
+            <span class="cert-icon"><i class="fa-solid fa-file-invoice-dollar"></i></span>
+            <h4>Diploma in Financial Accounting</h4>
+            <span>2022 — G-TEC Computer Education, Punalur, Kerala</span>
+            <p>Foundational accounting and financial concepts.</p>
+          </div>
+          <div class="cert-card">
+            <span class="cert-icon"><i class="fa-solid fa-route"></i></span>
+            <h4>Diploma in Logistics &amp; Shipping</h4>
+            <span>2020 — Indian Institute of Logistics</span>
+            <p>Core logistics and shipping fundamentals.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="experience-roles" id="experience">
+      <div class="section-inner">
+        <p class="section-eyebrow">Experience</p>
+        <h2 class="section-title">What I actually do</h2>
+
+        <div class="role-grid">
+          <div class="role-card">
+            <span class="role-tag">Current Role</span>
+            <h3>Frontend Developer</h3>
+            <ul>
+              <li>Amplitude Software Systems Pvt. Ltd. / Jupiter Business Systems — July 2024 to Present</li>
+              <li>Build and maintain interfaces for enterprise ERP applications, websites, and customer/partner portals
+              </li>
+              <li>Contribute to Jupiter Business Manager (JBM), Net4Log, and HIMS AccessNet</li>
+            </ul>
+          </div>
+          <div class="role-card log">
+            <span class="role-tag">Earlier Roles</span>
+            <h3>Software Developer &amp; Python Intern</h3>
+            <ul>
+              <li>Software Developer — MashupTech, Infopark, Kochi (Jan 2024)</li>
+              <li>Python Developer Intern — Inmakes Infotech Pvt. Ltd., Kochi (Jan – Jun 2023)</li>
+              <li>Built CRUD apps, forms and Django templates alongside frontend fundamentals</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GOALS ============ -->
+    <section class="goals" id="goals">
+      <div class="section-inner">
+        <p class="section-eyebrow">Goals</p>
+        <h2 class="section-title">What I'm working toward</h2>
+
+        <div class="about-grid">
+          <div class="about-card">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <h3>Finish My BCA</h3>
+            <p>Complete my Bachelor of Computer Applications at Manipal University Jaipur.</p>
+          </div>
+          <div class="about-card">
+            <i class="fa-brands fa-react"></i>
+            <h3>Go Deeper on React &amp; ASP.NET MVC</h3>
+            <p>Build on my working knowledge of React.js and ASP.NET MVC toward full stack ownership.</p>
+          </div>
+          <div class="about-card">
+            <i class="fa-brands fa-python"></i>
+            <h3>Strengthen Python &amp; Django</h3>
+            <p>Take on more backend responsibility using Python and Django alongside my frontend work.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FUTURE VISION ============ -->
+    <section class="vision-band" id="vision">
+      <div class="section-inner">
+        <div class="vision-card">
+          <i class="fa-solid fa-compass"></i>
+          <h3>I want to build interfaces that make complex systems feel simple.</h3>
+          <p>Long term, that means growing from frontend development into full stack ownership — using React.js, ASP.NET
+            MVC, Python and Django to own more of the stack, not just the interface.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="section-inner footer-inner">
+      <div class="brand"><span class="brand-mark">RJ</span><span class="brand-name">Roshan Jose</span></div>
+      <p>Frontend Developer</p>
+      <div class="contact-socials">
+        <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="mailto:roshanjosekurian@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+      <p>&copy; <span id="year"></span> Roshan Jose. Built with HTML, CSS &amp; JavaScript.</p>
+      <button class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="developer.html">Developer</a>
+        <a href="logistics.html">Logistics</a>
+        <a href="projects.html">Projects</a>
+        <a href="skills.html">Skills</a>
+        <a href="startup.html">Startup</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ AI ASSISTANT ============ -->
+  <div class="ai-widget" id="aiWidget">
+    <button class="ai-fab" id="aiFab" aria-label="Open AI Assistant"><i class="fa-solid fa-robot"></i></button>
+
+    <div class="ai-panel" id="aiPanel">
+      <div class="ai-panel-head">
+        <div class="ai-avatar"><i class="fa-solid fa-robot"></i></div>
+        <div><strong>AI Assistant</strong>
+          <p>Ask me anything about my work, skills or experience.</p>
+        </div>
+        <button class="ai-close" id="aiClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+
+      <div class="ai-body" id="aiBody">
+        <div class="ai-msg ai-msg-bot">Hi! I'm your AI assistant. You can ask me about Roshan's projects, skills,
+          experience and more.</div>
+      </div>
+
+      <div class="ai-suggestions" id="aiSuggestions">
+        <button data-q="Tell me about Roshan">Tell me about Roshan</button>
+        <button data-q="What projects has he built?">What projects has he built?</button>
+        <button data-q="What are his skills?">What are his skills?</button>
+        <button data-q="Download his resume">Download his resume</button>
+      </div>
+
+      <form class="ai-input" id="aiForm">
+        <input type="text" id="aiInput" placeholder="Ask a question..." autocomplete="off" />
+        <button type="submit" aria-label="Send"><i class="fa-solid fa-paper-plane"></i></button>
+      </form>
     </div>
   </div>
-</header>
 
-<main id="top">
-
-<!-- ============ WHO AM I ============ -->
-<section class="bio about-hero" id="who">
-  <div class="section-inner">
-    <div class="bio-grid">
-      <div class="bio-visual"><i class="fa-solid fa-user-astronaut"></i></div>
-      <div class="bio-copy">
-        <p class="section-eyebrow">Who Am I</p>
-        <h2 class="section-title">The <span class="grad-text">full story</span></h2>
-        <p>I'm Roshan Jose Kurian, a Frontend Developer based in Kerala, India, with 2+ years of experience building and maintaining responsive web interfaces for ERP systems, logistics platforms, healthcare applications, corporate websites, and customer/partner portals.</p>
-        <p>I started with zero IT background. What began as self-learning HTML, CSS and JavaScript turned into a Python Full Stack internship, then a role building frontend components for enterprise business systems.</p>
-        <p>I'm skilled in HTML5, CSS3, Bootstrap, JavaScript, jQuery and Razor Views, with working knowledge of React.js, ASP.NET MVC, Python and Django — and I care about clean, responsive interfaces that hold up across browsers.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ CAREER JOURNEY ============ -->
-<section class="journey" id="journey">
-  <div class="section-inner">
-    <p class="section-eyebrow">Career Journey</p>
-    <h2 class="section-title">Every step has shaped <span class="grad-text">who I am today</span></h2>
-
-    <div class="timeline">
-      <div class="timeline-line"></div>
-
-      <div class="tl-item" data-side="left">
-        <div class="tl-dot"></div>
-        <div class="tl-card"><span class="tl-year">2024 — Present</span><h4>Frontend Developer</h4><p>Amplitude Software Systems Pvt. Ltd. / Jupiter Business Systems — building enterprise ERP, JBM and Net4Log interfaces.</p></div>
-      </div>
-      <div class="tl-item" data-side="right">
-        <div class="tl-dot"></div>
-        <div class="tl-card"><span class="tl-year">Jan 2024</span><h4>Software Developer</h4><p>MashupTech, Infopark Technology Business Center, Kochi — responsive pages and frontend projects.</p></div>
-      </div>
-      <div class="tl-item" data-side="left">
-        <div class="tl-dot"></div>
-        <div class="tl-card"><span class="tl-year">Jan – Jun 2023</span><h4>Python Developer Intern</h4><p>Inmakes Infotech Pvt. Ltd., Kochi — Django apps, CRUD operations and templates.</p></div>
-      </div>
-      <div class="tl-item" data-side="right">
-        <div class="tl-dot"></div>
-        <div class="tl-card"><span class="tl-year">2022</span><h4>Diploma in Financial Accounting</h4><p>G-TEC Computer Education, Punalur, Kerala.</p></div>
-      </div>
-      <div class="tl-item" data-side="left">
-        <div class="tl-dot"></div>
-        <div class="tl-card"><span class="tl-year">2020</span><h4>Diploma in Logistics &amp; Shipping</h4><p>Indian Institute of Logistics.</p></div>
-      </div>
-      <div class="tl-item" data-side="right">
-        <div class="tl-dot"></div>
-        <div class="tl-card"><span class="tl-year">Ongoing</span><h4>BCA — Pursuing</h4><p>Manipal University Jaipur.</p></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ EDUCATION ============ -->
-<section class="education" id="education">
-  <div class="section-inner">
-    <p class="section-eyebrow">Education</p>
-    <h2 class="section-title">How I actually learned this</h2>
-
-    <div class="certs-grid">
-      <div class="cert-card">
-        <span class="cert-icon"><i class="fa-solid fa-graduation-cap"></i></span>
-        <h4>Bachelor of Computer Applications (BCA)</h4>
-        <span>Pursuing — Manipal University Jaipur</span>
-        <p>Currently completing my BCA while working as a Frontend Developer.</p>
-      </div>
-      <div class="cert-card">
-        <span class="cert-icon"><i class="fa-solid fa-file-invoice-dollar"></i></span>
-        <h4>Diploma in Financial Accounting</h4>
-        <span>2022 — G-TEC Computer Education, Punalur, Kerala</span>
-        <p>Foundational accounting and financial concepts.</p>
-      </div>
-      <div class="cert-card">
-        <span class="cert-icon"><i class="fa-solid fa-route"></i></span>
-        <h4>Diploma in Logistics &amp; Shipping</h4>
-        <span>2020 — Indian Institute of Logistics</span>
-        <p>Core logistics and shipping fundamentals.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ EXPERIENCE ============ -->
-<section class="experience-roles" id="experience">
-  <div class="section-inner">
-    <p class="section-eyebrow">Experience</p>
-    <h2 class="section-title">What I actually do</h2>
-
-    <div class="role-grid">
-      <div class="role-card">
-        <span class="role-tag">Current Role</span>
-        <h3>Frontend Developer</h3>
-        <ul>
-          <li>Amplitude Software Systems Pvt. Ltd. / Jupiter Business Systems — July 2024 to Present</li>
-          <li>Build and maintain interfaces for enterprise ERP applications, websites, and customer/partner portals</li>
-          <li>Contribute to Jupiter Business Manager (JBM), Net4Log, and HIMS AccessNet</li>
-        </ul>
-      </div>
-      <div class="role-card log">
-        <span class="role-tag">Earlier Roles</span>
-        <h3>Software Developer &amp; Python Intern</h3>
-        <ul>
-          <li>Software Developer — MashupTech, Infopark, Kochi (Jan 2024)</li>
-          <li>Python Developer Intern — Inmakes Infotech Pvt. Ltd., Kochi (Jan – Jun 2023)</li>
-          <li>Built CRUD apps, forms and Django templates alongside frontend fundamentals</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ GOALS ============ -->
-<section class="goals" id="goals">
-  <div class="section-inner">
-    <p class="section-eyebrow">Goals</p>
-    <h2 class="section-title">What I'm working toward</h2>
-
-    <div class="about-grid">
-      <div class="about-card">
-        <i class="fa-solid fa-graduation-cap"></i>
-        <h3>Finish My BCA</h3>
-        <p>Complete my Bachelor of Computer Applications at Manipal University Jaipur.</p>
-      </div>
-      <div class="about-card">
-        <i class="fa-brands fa-react"></i>
-        <h3>Go Deeper on React &amp; ASP.NET MVC</h3>
-        <p>Build on my working knowledge of React.js and ASP.NET MVC toward full stack ownership.</p>
-      </div>
-      <div class="about-card">
-        <i class="fa-brands fa-python"></i>
-        <h3>Strengthen Python &amp; Django</h3>
-        <p>Take on more backend responsibility using Python and Django alongside my frontend work.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ FUTURE VISION ============ -->
-<section class="vision-band" id="vision">
-  <div class="section-inner">
-    <div class="vision-card">
-      <i class="fa-solid fa-compass"></i>
-      <h3>I want to build interfaces that make complex systems feel simple.</h3>
-      <p>Long term, that means growing from frontend development into full stack ownership — using React.js, ASP.NET MVC, Python and Django to own more of the stack, not just the interface.</p>
-    </div>
-  </div>
-</section>
-
-</main>
-
-<!-- FOOTER -->
-<footer class="footer">
-  <div class="section-inner footer-inner">
-    <div class="brand"><span class="brand-mark">RJ</span><span class="brand-name">Roshan Jose</span></div>
-    <p>Frontend Developer</p>
-    <div class="contact-socials">
-      <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-      <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-      <a href="mailto:roshanjosekurian@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
-    </div>
-    <p>&copy; <span id="year"></span> Roshan Jose. Built with HTML, CSS &amp; JavaScript.</p>
-    <button class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
-    <div class="footer-links">
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="developer.html">Developer</a>
-      <a href="logistics.html">Logistics</a>
-      <a href="projects.html">Projects</a>
-      <a href="skills.html">Skills</a>
-      <a href="startup.html">Startup</a>
-      <a href="contact.html">Contact</a>
-    </div>
-  </div>
-</footer>
-
-<!-- ============ AI ASSISTANT ============ -->
-<div class="ai-widget" id="aiWidget">
-  <button class="ai-fab" id="aiFab" aria-label="Open AI Assistant"><i class="fa-solid fa-robot"></i></button>
-
-  <div class="ai-panel" id="aiPanel">
-    <div class="ai-panel-head">
-      <div class="ai-avatar"><i class="fa-solid fa-robot"></i></div>
-      <div><strong>AI Assistant</strong><p>Ask me anything about my work, skills or experience.</p></div>
-      <button class="ai-close" id="aiClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
-    </div>
-
-    <div class="ai-body" id="aiBody">
-      <div class="ai-msg ai-msg-bot">Hi! I'm your AI assistant. You can ask me about Roshan's projects, skills, experience and more.</div>
-    </div>
-
-    <div class="ai-suggestions" id="aiSuggestions">
-      <button data-q="Tell me about Roshan">Tell me about Roshan</button>
-      <button data-q="What projects has he built?">What projects has he built?</button>
-      <button data-q="What are his skills?">What are his skills?</button>
-      <button data-q="Download his resume">Download his resume</button>
-    </div>
-
-    <form class="ai-input" id="aiForm">
-      <input type="text" id="aiInput" placeholder="Ask a question..." autocomplete="off" />
-      <button type="submit" aria-label="Send"><i class="fa-solid fa-paper-plane"></i></button>
-    </form>
-  </div>
-</div>
-
-<script src="js/script.js"></script>
+  <script src="js/script.js"></script>
 </body>
+
 </html>
